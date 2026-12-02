@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialix (腕上造物) · Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b090c;
+      --surface: #161115;
+      --line: #2f222a;
+      --text: #f7f1eb;
+      --muted: #b3a2a7;
+      --accent: #ff4d5e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      gap: 12px;
+    }
+    .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { font-size: 17px; font-weight: 650; margin: 24px 0 8px; color: var(--text); }
+    p, li { font-size: 14.5px; color: var(--muted); }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li + li { margin-top: 8px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 77, 94, 0.14);
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] a[data-lang="en"] { display: inline-block; }
+    html[data-active-lang="zh"] a[data-lang="zh"] { display: inline-block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="./" data-lang="en">← Back to Dialix Support</a>
+      <a class="back-link" href="./" data-lang="zh">← 返回腕上造物技术支持</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <article data-lang="en">
+      <div class="badge">100% On-Device · Zero Tracking</div>
+      <h1>Privacy Policy — Dialix</h1>
+      <div class="meta">Last Updated: 2026 · Developer: lingda-xia</div>
+
+      <p>
+        Your privacy is fundamental to <strong>Dialix</strong> (also known as <strong>腕上造物</strong>). Dialix is designed to operate <strong>100% locally on your Apple devices</strong>. We do not operate user-data servers, we do not require account registration, and we do not collect, sell, track, or transmit your personal data to any third party.
+      </p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <p>
+        Dialix does not integrate any third-party analytics, advertising, crash-reporting, or behavioral tracking SDKs. We do not collect your name, email address, device identifiers, browsing history, or usage analytics.
+      </p>
+
+      <h2>2. Optional On-Device Permissions</h2>
+      <p>
+        All system permissions in Dialix are optional and requested only when you choose to use a specific feature. Every piece of accessed data stays strictly on your iPhone and paired Apple Watch:
+      </p>
+      <ul>
+        <li><strong>Photos Library (Add Only):</strong> Used solely to save the watch face background image you export to your Photos library. Dialix cannot read or access your existing photos.</li>
+        <li><strong>Apple Health (HealthKit):</strong> If you enable the Steps or Heart Rate widget, Dialix reads your daily step count and latest heart rate strictly locally on-device to render watch widgets. Health data is never uploaded, shared with third parties, or used for advertising, marketing, or data mining.</li>
+        <li><strong>Calendar (EventKit):</strong> If you enable the Next Event widget, Dialix reads your upcoming calendar events locally on-device to display your next schedule on Apple Watch. Calendar data never leaves your devices.</li>
+        <li><strong>Location (When In Use):</strong> If you enable the Sunrise &amp; Sunset solar widget, Dialix accesses your approximate coordinates locally to compute sunrise and sunset times completely offline using astronomical formulas. Your location is never tracked in the background and never transmitted to any server.</li>
+      </ul>
+
+      <h2>3. Local Storage &amp; Watch Sync</h2>
+      <p>
+        Your theme preferences, widget styles, hydration counter, countdown targets, and cached widget snapshots are stored solely on your devices using Apple's <code>UserDefaults</code> (and shared locally between the Watch app and Watch Widget extension via an Apple App Group) and synced directly between your paired iPhone and Apple Watch via Apple's <code>WatchConnectivity</code> framework.
+      </p>
+
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>
+        Dialix offers optional one-time purchases and auto-renewable VIP subscriptions processed exclusively by Apple through StoreKit. We never receive or store your payment card or billing information. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period via your Apple Account Settings. For subscription terms, please review <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard EULA</a>.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Because Dialix does not collect any personal information from any user, we do not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if new features are added. Any updates will be published on this page with an updated revision date.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        If you have any questions regarding this Privacy Policy, please contact us at <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>.
+      </p>
+    </article>
+
+    <article data-lang="zh">
+      <div class="badge">100% 纯本地运行 · 零数据追踪</div>
+      <h1>隐私政策 — 腕上造物 (Dialix)</h1>
+      <div class="meta">更新日期：2026 年 · 开发者：lingda-xia</div>
+
+      <p>
+        <strong>腕上造物（英文名：Dialix）</strong>高度重视您的个人隐私。本应用从设计之初即坚持 <strong>100% 纯设备本地运行</strong>：我们不设用户数据后端服务器，无需注册账号，也不收集、出售、追踪或向任何第三方传输您的个人数据。
+      </p>
+
+      <h2>1. 我们不收集任何个人数据</h2>
+      <p>
+        本应用未集成任何第三方统计分析、广告归因或用户行为追踪 SDK。我们不会收集您的姓名、手机号、设备标识符、使用习惯或任何可识别个人身份的信息。
+      </p>
+
+      <h2>2. 可选本地系统权限说明</h2>
+      <p>
+        本应用中的所有系统权限均为可选项，仅在您主动使用对应功能时向系统申请，且所有数据仅在您的 iPhone 与配对的 Apple Watch 本地处理：
+      </p>
+      <ul>
+        <li><strong>照片图库（仅添加照片）：</strong>仅用于将您定制导出的表盘背景图片保存到系统相册，本应用无法读取您相册中的其他照片。</li>
+        <li><strong>Apple 健康（HealthKit）：</strong>仅当您启用「步数」或「心率」小组件时，在设备本地读取您的今日步数与最新心率以供手表组件展示。您的健康数据绝不会离开您的设备，绝不向第三方共享，也绝不用于广告、营销或数据挖掘。</li>
+        <li><strong>日历（EventKit）：</strong>仅当您启用「下一日程」小组件时，在设备本地读取您即将到来的日历安排并展示在手表端，日程内容绝不上传。</li>
+        <li><strong>位置信息（使用应用期间）：</strong>仅当您启用「日出日落」小组件时，在本地获取一次位置坐标，通过纯离线天文算法计算日出日落时间；不进行后台定位追踪，也不向任何服务器发送您的位置。</li>
+      </ul>
+
+      <h2>3. 本地存储与手机手表同步</h2>
+      <p>
+        您的表盘外观设置、小组件样式、饮水计数、倒数日及小组件缓存快照仅保存在您自己的设备本地（通过苹果原生 <code>UserDefaults</code> 与手表端 App Group 共享），并通过苹果系统级 <code>WatchConnectivity</code> 框架在您配对的 iPhone 与 Apple Watch 之间点对点同步。
+      </p>
+
+      <h2>4. 应用内购买与自动续费订阅</h2>
+      <p>
+        本应用提供的单款买断、永久 VIP 与月度/年度自动续费订阅均完全通过苹果官方 StoreKit 渠道完成结算，我们不会接触或保存您的支付方式与账单信息。自动续费订阅可在当前计费周期结束前至少 24 小时，通过 iPhone「设置 → Apple 账户 → 订阅」随时取消。使用条款适用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（EULA）</a>。
+      </p>
+
+      <h2>5. 未成年人隐私保护</h2>
+      <p>
+        由于本应用不收集任何用户的个人信息，我们不会刻意收集任何儿童或未成年人的个人数据。
+      </p>
+
+      <h2>6. 隐私政策更新</h2>
+      <p>
+        如未来随功能迭代需要调整本隐私政策，我们将在本页面同步公布最新版本与更新日期。
+      </p>
+
+      <h2>7. 联系我们</h2>
+      <p>
+        如您对本隐私政策有任何疑问，请通过邮件联系：<a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>。
+      </p>
+    </article>
+
+    <footer>
+      <span>Dialix · 腕上造物</span>
+      <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute('data-active-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      try { localStorage.setItem('site_lang', lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem('site_lang'); } catch (e) {}
+      var browserZh = (navigator.language || '').toLowerCase().startsWith('zh');
+      setLang(saved || (browserZh ? 'zh' : 'en'));
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialix (腕上造物) · Support</title>
+  <style>
+    :root {
+      --bg: #0b090c;
+      --surface: #161115;
+      --line: #2f222a;
+      --text: #f7f1eb;
+      --muted: #b3a2a7;
+      --accent: #ff4d5e;
+      --accent-soft: rgba(255, 77, 94, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top right, rgba(255, 77, 94, 0.10), transparent 40%),
+                  radial-gradient(circle at top left, rgba(77, 243, 255, 0.08), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      gap: 12px;
+    }
+    .back-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      margin-bottom: 24px;
+    }
+    .hero img {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
+    }
+    .hero h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .hero p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      font-size: 17px;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .faq-item + .faq-item {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .faq-item h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .faq-item p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff7f5;
+    }
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--text); text-decoration: none; }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] a[data-lang="en"], html[data-active-lang="en"] span[data-lang="en"] { display: inline-block; }
+    html[data-active-lang="zh"] a[data-lang="zh"], html[data-active-lang="zh"] span[data-lang="zh"] { display: inline-block; }
+    @media (max-width: 520px) {
+      .hero { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="../" data-lang="en">← All Apps</a>
+      <a class="back-link" href="../" data-lang="zh">← 返回全部应用</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <img src="./icon.png" alt="Dialix App Icon" />
+      <div>
+        <h1 data-lang="en">Dialix Support</h1>
+        <h1 data-lang="zh">腕上造物 (Dialix) 技术支持</h1>
+        <p data-lang="en">Custom Watch Faces &amp; 100% On-Device OLED Widgets for Apple Watch</p>
+        <p data-lang="zh">多风格自定义表盘与 100% 纯本地 Apple Watch 小组件工坊</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-lang="en">Contact Us</h2>
+      <h2 data-lang="zh">联系我们</h2>
+      <p style="font-size:14px;color:var(--muted);" data-lang="en">
+        Have a question, bug report, or theme suggestion? Send us an email and we will get back to you promptly.
+      </p>
+      <p style="font-size:14px;color:var(--muted);" data-lang="zh">
+        如果您在使用过程中遇到任何问题、购买疑问，或有希望新增的表盘风格建议，欢迎随时发邮件联系我们。
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:lixy19068@gmail.com?subject=Dialix%20Support" data-lang="en">Email: lixy19068@gmail.com</a>
+        <a class="btn" href="mailto:lixy19068@gmail.com?subject=%E8%85%95%E4%B8%8A%E9%80%A0%E7%89%A9%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81" data-lang="zh">发送邮件：lixy19068@gmail.com</a>
+        <a class="btn secondary" href="./privacy.html" data-lang="en">Privacy Policy</a>
+        <a class="btn secondary" href="./privacy.html" data-lang="zh">隐私政策</a>
+        <a class="btn secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" data-lang="en">Terms of Use (EULA)</a>
+        <a class="btn secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" data-lang="zh">使用条款 (EULA)</a>
+      </div>
+    </div>
+
+    <div class="card" data-lang="en">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>1. How do I apply a watch face to my Apple Watch?</h3>
+        <p>Pick a theme and customize its palette, dial frame, and clock layout in Dialix, then tap "Save to Photos". Open the Apple Watch app on iPhone → Face Gallery → Photos, choose your saved artwork, and set it as your watch face.</p>
+      </div>
+      <div class="faq-item">
+        <h3>2. How do I add Dialix widgets/complications to my watch face?</h3>
+        <p>Long-press your watch face on Apple Watch → tap Edit → swipe to Complications → tap any rectangular, circular, or corner slot → scroll to Dialix and choose from all 11 live widgets (Steps, Heart Rate, Hydration, Next Event, Battery, Countdown, Solar, Moon Phase, Day/Week Progress, Motto).</p>
+      </div>
+      <div class="faq-item">
+        <h3>3. How does the live Watch app work?</h3>
+        <p>Open Dialix directly on your Apple Watch to view the live animated watch face. Tap the background to cycle color palettes, tap the bottom widget pill to cycle live widgets, or swipe vertically to adjust settings and permissions.</p>
+      </div>
+      <div class="faq-item">
+        <h3>4. How do I restore purchases or manage my VIP subscription?</h3>
+        <p>Tap "Restore Purchases" at the bottom of the catalog or VIP sheet using the same Apple Account. Subscriptions can be managed or canceled anytime in iPhone Settings → Apple Account → Subscriptions.</p>
+      </div>
+      <div class="faq-item">
+        <h3>5. Is my health, calendar, or location data uploaded to any server?</h3>
+        <p>No. Dialix is 100% on-device. Steps, heart rate, calendar events, and one-time solar coordinates are processed strictly on your iPhone and Apple Watch and are never sent to external servers.</p>
+      </div>
+    </div>
+
+    <div class="card" data-lang="zh">
+      <h2>常见问题（FAQ）</h2>
+      <div class="faq-item">
+        <h3>1. 如何将自定义表盘设置到 Apple Watch？</h3>
+        <p>在「腕上造物」中选择喜欢的主题，调整配色、表框与时间布局后点击「保存到照片」。打开 iPhone 上的 Watch 应用 → 表盘图库 → 照片表盘，选中刚保存的图片即可一键设为表盘。</p>
+      </div>
+      <div class="faq-item">
+        <h3>2. 如何在表盘上挂载「腕上造物」手表小组件？</h3>
+        <p>在 Apple Watch 屏幕长按表盘 → 点击「编辑」→ 滑动到「复杂功能」→ 点击任意矩形、圆形或角落槽位 → 下滑找到「腕上造物」，即可从全部 11 款本地小组件（步数、心率、饮水、日程、电量、倒数日、日出日落、月相、日/周进度、个性短句）中任选挂载。</p>
+      </div>
+      <div class="faq-item">
+        <h3>3. 手表端 App 怎么操作？</h3>
+        <p>在 Apple Watch 应用列表打开「腕上造物」，即可全屏运行动态表盘：轻点屏幕可切换配色，轻点底部组件胶囊可切换实时小组件，上下滑动可进入外观控制与权限管理页。</p>
+      </div>
+      <div class="faq-item">
+        <h3>4. 如何恢复购买或管理 VIP 订阅？</h3>
+        <p>使用同一个 Apple 账户，在应用首页底部或 VIP 页面点击「恢复购买」即可同步权益。如需管理或取消自动续费订阅，请前往 iPhone「设置 → Apple 账户 → 订阅」。</p>
+      </div>
+      <div class="faq-item">
+        <h3>5. 我的健康、日历或位置数据会上传服务器吗？</h3>
+        <p>不会。「腕上造物」100% 纯本地运行，步数、心率、日历日程与日出日落坐标均仅在您的 iPhone 与 Apple Watch 本地读取与计算，绝不上传至任何服务器。</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>Dialix · 腕上造物</span>
+      <span>
+        <a href="./privacy.html" data-lang="en">Privacy Policy</a>
+        <a href="./privacy.html" data-lang="zh">隐私政策</a>
+        &nbsp;·&nbsp;
+        <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute('data-active-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      try { localStorage.setItem('site_lang', lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem('site_lang'); } catch (e) {}
+      var browserZh = (navigator.language || '').toLowerCase().startsWith('zh');
+      setLang(saved || (browserZh ? 'zh' : 'en'));
+    })();
+  </script>
+</body>
+</html>
