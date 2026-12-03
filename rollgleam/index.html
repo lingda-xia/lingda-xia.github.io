@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RollGleam · Support</title>
+  <style>
+    :root {
+      --bg: #0c090a;
+      --surface: #171214;
+      --line: #332226;
+      --text: #f7f2ef;
+      --muted: #b6a5a9;
+      --accent: #b8152b;
+      --accent-bright: #ff4f64;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top right, rgba(184, 21, 43, 0.16), transparent 42%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    .lang-panel { display: none; }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      margin-bottom: 20px;
+    }
+    .hero img {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
+    }
+    .hero h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .hero p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 { font-size: 17px; margin-bottom: 12px; color: var(--text); }
+    .faq-item + .faq-item {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .faq-item h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .faq-item p { font-size: 14px; color: var(--muted); }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff7f5;
+    }
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--text); text-decoration: none; }
+    @media (max-width: 520px) {
+      .hero { flex-direction: column; align-items: flex-start; }
+    }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display: block; }
+    html[data-active-lang="ja"] [data-lang="ja"] { display: block; }
+    html[data-active-lang="de"] [data-lang="de"] { display: block; }
+    html[data-active-lang="es"] [data-lang="es"] { display: block; }
+    html[data-active-lang="fr"] [data-lang="fr"] { display: block; }
+    html[data-active-lang="pt-BR"] [data-lang="pt-BR"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="../">← All Apps</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh-Hans" onclick="setLang('zh-Hans')">中文</button>
+        <button type="button" id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button type="button" id="btn-pt-BR" onclick="setLang('pt-BR')">PT</button>
+      </div>
+    </div>
+
+    <div class="lang-panel" data-lang="en">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · Support</h1>
+          <p>Help with RollGleam on iPhone, including photo access, compression, cleanup, and purchases.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Email support</h2>
+        <p style="font-size:14px;color:var(--muted);">Tell us what happened and include your iPhone model and iOS version. Keep private photos, passwords, and payment details out of the message.</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">Privacy Policy</a>
+          <a class="btn secondary" href="./terms.html">Terms of Use</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>Photo access</h3>
+          <p>If photos are missing in RollGleam, go to Settings → Privacy &amp; Security → Photos → RollGleam. Review the access you granted. With limited access, only the photos and videos you select appear.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Compressed copies</h3>
+          <p>Successful compression saves a separate copy in Photos and keeps the original. Check both versions before deciding which one to keep.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Recently Deleted</h3>
+          <p>After an approved deletion, check Photos → Recently Deleted for eligible items. If you use iCloud Photos, deletions may sync to other devices on your Apple Account.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Subscriptions and purchases</h3>
+          <p>To restore an active subscription, open the RollGleam subscription screen and tap Restore purchases using the Apple Account used for the purchase. You can manage or cancel subscriptions under Settings → your name → Subscriptions.</p>
+        </div>
+      </div>
+    </div>
+    <div class="lang-panel" data-lang="zh-Hans">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · 支持</h1>
+          <p>在 iPhone 上使用 RollGleam 时，如果遇到相册权限、压缩、清理或订阅问题，可以在这里找到帮助。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>通过邮箱联系</h2>
+        <p style="font-size:14px;color:var(--muted);">请描述遇到的问题，并附上 iPhone 型号和 iOS 版本。请勿在邮件中附上私人照片、密码或支付资料。</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">隐私政策</a>
+          <a class="btn secondary" href="./terms.html">使用条款</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>相册访问权限</h3>
+          <p>如果在 RollGleam 找不到某些照片，请打开「设置 → 隐私与安全性 → 照片 → RollGleam」查看授权。只允许访问选定项目时，应用只显示你授权的照片和视频。</p>
+        </div>
+        <div class="faq-item">
+          <h3>压缩后的副本</h3>
+          <p>压缩成功后，副本会单独保存在「照片」，原件也会保留。决定留哪一份前，可以先比较两份。</p>
+        </div>
+        <div class="faq-item">
+          <h3>最近删除</h3>
+          <p>确认删除后，可在系统「照片 → 最近删除」查看符合恢复条件的项目。如果开启了 iCloud 照片，删除可能同步到同一 Apple 账户的其他设备。</p>
+        </div>
+        <div class="faq-item">
+          <h3>订阅与购买</h3>
+          <p>如需恢复有效订阅，请使用购买时的 Apple 账户，在 RollGleam 订阅页点「恢复购买」。要管理或取消订阅，请打开「设置 → 你的姓名 → 订阅」。</p>
+        </div>
+      </div>
+    </div>
+    <div class="lang-panel" data-lang="ja">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · サポート</h1>
+          <p>iPhone版RollGleamの写真へのアクセス、圧縮、整理、購入に関するヘルプです。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>メールで問い合わせる</h2>
+        <p style="font-size:14px;color:var(--muted);">問題の内容に加えて、iPhoneの機種とiOSのバージョンをお知らせください。個人的な写真、パスワード、お支払い情報の送信はお控えください。</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">プライバシーポリシー</a>
+          <a class="btn secondary" href="./terms.html">利用規約</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>写真へのアクセス</h3>
+          <p>RollGleamに写真が表示されない場合は、設定 → プライバシーとセキュリティ → 写真 → RollGleam でアクセス許可をご確認ください。アクセスを制限している場合は、許可した写真と動画だけが表示されます。</p>
+        </div>
+        <div class="faq-item">
+          <h3>圧縮したコピー</h3>
+          <p>圧縮に成功すると、元のファイルを残したまま、別のコピーが「写真」に保存されます。どちらを残すか決める前に両方をご確認ください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>最近削除した項目</h3>
+          <p>削除を確定した後は、「写真」の「最近削除した項目」で復元できる項目をご確認ください。iCloud写真を使用している場合、削除がほかの端末にも同期されることがあります。</p>
+        </div>
+        <div class="faq-item">
+          <h3>サブスクリプションと購入</h3>
+          <p>有効なサブスクリプションを復元するには、購入時のApple Accountを使用し、RollGleamで「購入を復元」を選択してください。管理やキャンセルは、設定 → 自分の名前 → サブスクリプション から行えます。</p>
+        </div>
+      </div>
+    </div>
+    <div class="lang-panel" data-lang="de">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · Support</h1>
+          <p>Hilfe zu RollGleam auf dem iPhone, vom Fotozugriff über das Aufräumen und Komprimieren bis hin zu Käufen.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Support per E-Mail</h2>
+        <p style="font-size:14px;color:var(--muted);">Beschreibe das Problem und nenne dein iPhone-Modell und deine iOS-Version. Sende bitte keine privaten Fotos, Passwörter oder Zahlungsdaten.</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">Datenschutzerklärung</a>
+          <a class="btn secondary" href="./terms.html">Nutzungsbedingungen</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>Fotozugriff</h3>
+          <p>Wenn Fotos in RollGleam fehlen, prüfe den Zugriff unter Einstellungen → Datenschutz &amp; Sicherheit → Fotos → RollGleam. Bei eingeschränktem Zugriff werden nur ausgewählte Elemente angezeigt.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Komprimierte Kopien</h3>
+          <p>Nach erfolgreicher Komprimierung wird eine separate Kopie in „Fotos“ gespeichert. Das Original bleibt erhalten. Prüfe beide Versionen, bevor du eine davon entfernst.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Zuletzt gelöscht</h3>
+          <p>Prüfe nach einer bestätigten Löschung in „Fotos“ den Ordner „Zuletzt gelöscht“. iCloud-Fotos kann die Löschung mit anderen Geräten synchronisieren.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Abonnements und Käufe</h3>
+          <p>Stelle ein aktives Abo in RollGleam über „Käufe wiederherstellen“ mit dem ursprünglichen Apple Account wieder her. Abonnements lassen sich unter Einstellungen → dein Name → Abonnements verwalten oder kündigen.</p>
+        </div>
+      </div>
+    </div>
+    <div class="lang-panel" data-lang="es">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · Soporte</h1>
+          <p>Ayuda para RollGleam en el iPhone, desde el acceso a Fotos hasta la compresión, la limpieza y las compras.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Contactar por correo</h2>
+        <p style="font-size:14px;color:var(--muted);">Describe lo ocurrido e indica el modelo de iPhone y la versión de iOS. Evita enviar fotos privadas, contraseñas o datos de pago.</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">Política de privacidad</a>
+          <a class="btn secondary" href="./terms.html">Condiciones de uso</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>Acceso a Fotos</h3>
+          <p>Si faltan fotos en RollGleam, abre Ajustes → Privacidad y seguridad → Fotos → RollGleam para revisar el permiso. Con acceso limitado, solo se muestran los elementos seleccionados.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Copias comprimidas</h3>
+          <p>Cuando la compresión termina correctamente, se guarda una copia en Fotos y se conserva el original. Revisa ambos archivos para decidir cuál quieres guardar.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Eliminado recientemente</h3>
+          <p>Tras confirmar una eliminación, busca los elementos recuperables en Fotos → Eliminado recientemente. Fotos en iCloud puede sincronizar la eliminación con tus otros dispositivos.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Suscripciones y compras</h3>
+          <p>Para restaurar una suscripción activa, pulsa Restaurar compras en la pantalla de suscripción de RollGleam con la cuenta de Apple original. Gestiona o cancela el plan en Ajustes → tu nombre → Suscripciones.</p>
+        </div>
+      </div>
+    </div>
+    <div class="lang-panel" data-lang="fr">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · Assistance</h1>
+          <p>Aide pour RollGleam sur iPhone, de l’accès à Photos à la compression, au nettoyage et aux achats.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Écrire à l’assistance</h2>
+        <p style="font-size:14px;color:var(--muted);">Décrivez le problème en précisant le modèle de votre iPhone et la version d’iOS. Évitez d’envoyer des photos privées, des mots de passe ou des données de paiement.</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">Politique de confidentialité</a>
+          <a class="btn secondary" href="./terms.html">Conditions d’utilisation</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>Accès à Photos</h3>
+          <p>Si des photos manquent dans RollGleam, vérifiez les autorisations dans Réglages → Confidentialité et sécurité → Photos → RollGleam. En accès limité, seuls les éléments sélectionnés s’affichent.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Copies compressées</h3>
+          <p>Si la compression réussit, une copie distincte est enregistrée dans Photos et l’original est conservé. Vérifiez les deux versions avant de décider laquelle garder.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Supprimées récemment</h3>
+          <p>Après une suppression confirmée, vérifiez Photos → Supprimées récemment pour les éléments récupérables. Photos iCloud peut synchroniser la suppression sur vos autres appareils.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Abonnements et achats</h3>
+          <p>Pour restaurer un abonnement actif, touchez Restaurer les achats dans RollGleam avec le compte Apple utilisé lors de l’achat. Gérez ou annulez votre abonnement dans Réglages → votre nom → Abonnements.</p>
+        </div>
+      </div>
+    </div>
+    <div class="lang-panel" data-lang="pt-BR">
+      <div class="hero">
+        <img src="./icon.png" alt="RollGleam App Icon" />
+        <div>
+          <h1>RollGleam · Suporte</h1>
+          <p>Ajuda para usar o RollGleam no iPhone, incluindo acesso ao Fotos, compressão, limpeza e compras.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Fale com o suporte</h2>
+        <p style="font-size:14px;color:var(--muted);">Descreva o que aconteceu e inclua o modelo do iPhone e a versão do iOS. Evite enviar fotos privadas, senhas e dados de pagamento.</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:lixy19068@gmail.com?subject=RollGleam%20Support">lixy19068@gmail.com</a>
+          <a class="btn secondary" href="./privacy.html">Política de Privacidade</a>
+          <a class="btn secondary" href="./terms.html">Termos de uso</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>Acesso ao Fotos</h3>
+          <p>Se houver fotos faltando no RollGleam, confira as permissões em Ajustes → Privacidade e Segurança → Fotos → RollGleam. Com acesso limitado, só aparecem os itens que você selecionou.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Cópias comprimidas</h3>
+          <p>Quando a compressão é concluída, o app salva uma cópia separada no Fotos e mantém o original. Confira as duas versões antes de decidir qual guardar.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Apagados</h3>
+          <p>Após confirmar uma exclusão, verifique a pasta Apagados no app Fotos para ver os itens que podem ser recuperados. O Fotos do iCloud pode sincronizar exclusões com seus outros dispositivos.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Assinaturas e compras</h3>
+          <p>Para restaurar uma assinatura ativa, toque em Restaurar compras no RollGleam usando a Conta Apple da compra original. Gerencie ou cancele assinaturas em Ajustes → seu nome → Assinaturas.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <span>RollGleam · lingda-xia</span>
+      <span>
+        <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a> · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+  <script>
+    var supported = ["en", "zh-Hans", "ja", "de", "es", "fr", "pt-BR"];
+    function setLang(lang) {
+      if (supported.indexOf(lang) === -1) lang = "en";
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang;
+      supported.forEach(function(c) {
+        var el = document.getElementById("btn-" + c);
+        if (el) el.classList.toggle("active", c === lang);
+      });
+      try { localStorage.setItem("rollgleam_lang", lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem("rollgleam_lang"); } catch (e) {}
+      if (saved && supported.indexOf(saved) !== -1) { setLang(saved); return; }
+      var nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("zh")) setLang("zh-Hans");
+      else if (nav.startsWith("ja")) setLang("ja");
+      else if (nav.startsWith("de")) setLang("de");
+      else if (nav.startsWith("es")) setLang("es");
+      else if (nav.startsWith("fr")) setLang("fr");
+      else if (nav.startsWith("pt")) setLang("pt-BR");
+      else setLang("en");
+    })();
+  </script>
+</body>
+</html>

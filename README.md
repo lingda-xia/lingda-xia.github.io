@@ -18,6 +18,11 @@ Each app lives in its own isolated subdirectory:
 │   ├── index.html          # Support URL: https://lingda-xia.github.io/dotcask-qr/
 │   ├── privacy.html        # Privacy Policy URL: https://lingda-xia.github.io/dotcask-qr/privacy.html
 │   └── terms.html          # Terms of Use URL: https://lingda-xia.github.io/dotcask-qr/terms.html
+├── rollgleam/              # RollGleam — Photo Cleanup & Compression
+│   ├── icon.png
+│   ├── index.html          # Support URL: https://lingda-xia.github.io/rollgleam/
+│   ├── privacy.html        # Privacy Policy URL: https://lingda-xia.github.io/rollgleam/privacy.html
+│   └── terms.html          # Terms of Use URL: https://lingda-xia.github.io/rollgleam/terms.html
 └── <future-app>/           # Add future apps as separate folders
     ├── index.html
     └── privacy.html

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RollGleam · Terms of Use</title>
+  <style>
+    :root {
+      --bg: #0c090a;
+      --surface: #171214;
+      --line: #332226;
+      --text: #f7f2ef;
+      --muted: #b6a5a9;
+      --accent: #9b0f22;
+      --accent-bright: #ff4f64;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top center, rgba(155, 15, 34, 0.18), transparent 40%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    article {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 22px; }
+    h2 { font-size: 17px; font-weight: 650; margin: 22px 0 8px; color: var(--text); }
+    p, li { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    strong { color: var(--text); }
+    a { color: var(--accent-bright); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display: block; }
+    html[data-active-lang="ja"] [data-lang="ja"] { display: block; }
+    html[data-active-lang="de"] [data-lang="de"] { display: block; }
+    html[data-active-lang="es"] [data-lang="es"] { display: block; }
+    html[data-active-lang="fr"] [data-lang="fr"] { display: block; }
+    html[data-active-lang="pt-BR"] [data-lang="pt-BR"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="./">← RollGleam Support</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh-Hans" onclick="setLang('zh-Hans')">中文</button>
+        <button type="button" id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button type="button" id="btn-pt-BR" onclick="setLang('pt-BR')">PT</button>
+      </div>
+    </div>
+
+    <article data-lang="en">
+      <h1>RollGleam Terms of Use</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>These terms apply to RollGleam for iPhone, provided by <strong>lingda-xia</strong>. If you download the app from the App Store, Apple’s Standard End User License Agreement governs your app license. These terms address how RollGleam’s media tools and optional subscriptions work. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard End User License Agreement</a></p>
+      <h2>Reviewing and deleting media</h2>
+      <p>RollGleam analyzes the photos and videos you authorize it to access. Similarity groups, suggested items to keep, and storage estimates help you review the library. Check the selected items before confirming a deletion. The app submits your request to iOS Photos, which applies its own confirmation and deletion rules.</p>
+      <p>If iCloud Photos is enabled, deletion can sync to other devices using the same Apple Account. Eligible items may be recoverable in Photos under <strong>Recently Deleted</strong> for up to 30 days, unless they are permanently deleted sooner. RollGleam is not a backup service and cannot restore permanently deleted items. Keep a separate copy of any media you want to preserve. <a href="https://support.apple.com/en-us/104967" target="_blank" rel="noopener">Apple’s guide to deleting and recovering photos</a></p>
+      <h2>Compressing media</h2>
+      <p>When compression succeeds, RollGleam saves a separate copy in Photos and retains the original. The copy may differ in quality or metadata depending on the media and settings. File sizes and storage savings shown before compression are estimates. Check the finished copy before deciding whether to delete the original. Keeping both files uses space for both.</p>
+      <h2>RollGleam Pro</h2>
+      <p>RollGleam Pro is an optional subscription when available in your App Store region. Before you buy, review the plan name, included features, billing period, price, and any free-trial terms shown in RollGleam and the Apple confirmation screen. Offer availability and trial eligibility depend on your storefront, Apple Account, and the plan.</p>
+      <p>Apple charges your Apple Account when you confirm a paid purchase. With an eligible free trial, the subscription converts to a paid plan at the disclosed price when the trial ends unless you cancel. Paid subscriptions automatically renew unless canceled under Apple’s terms. To avoid a trial charge, cancel at least 24 hours before the trial ends. Check the App Store for your renewal date and any applicable price changes. <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple Media Services Terms and Conditions</a></p>
+      <ul>
+        <li><strong>Cancel or change a plan.</strong> On iPhone, go to <strong>Settings → [your name] → Subscriptions → RollGleam</strong>. Deleting RollGleam does not cancel your subscription. <a href="https://support.apple.com/en-us/118428" target="_blank" rel="noopener">Apple’s cancellation instructions</a></li>
+        <li><strong>Restore a purchase.</strong> Use <strong>Restore purchases</strong> in RollGleam with the Apple Account used for the purchase. Restoring checks for an active entitlement and does not start a new subscription.</li>
+        <li><strong>Request a refund.</strong> Use Apple’s refund process for App Store charges. Eligibility depends on Apple’s rules and the laws that apply to your purchase. <a href="https://support.apple.com/en-us/118223" target="_blank" rel="noopener">Apple’s refund instructions</a></li>
+      </ul>
+      <h2>Your media and legal rights</h2>
+      <p>You retain ownership of your media. Use the app only with media you are authorized to access and modify. Photo permissions, local storage, supported media formats, and Apple service availability can affect whether a feature works. These terms do not limit any mandatory consumer rights or remedies under the law that applies to you.</p>
+      <h2>Privacy and support</h2>
+      <p>For questions about the app or these terms, contact <strong>lixy19068@gmail.com</strong>. The privacy policy explains how the app uses and stores information. <a href="./privacy.html">RollGleam Privacy Policy</a></p>
+      <p>If a material change requires notice under applicable law, we will provide that notice.</p>
+    </article>
+    <article data-lang="zh-Hans">
+      <h1>RollGleam 使用条款</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>本条款适用于 <strong>lingda-xia</strong> 提供的 iPhone 版 RollGleam。通过 App Store 下载时，应用许可适用 Apple 标准最终用户许可协议。本条款说明 RollGleam 的相册工具及可选订阅如何运作。 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议</a></p>
+      <h2>筛选和删除媒体</h2>
+      <p>RollGleam 分析你授权访问的照片与视频。相似分组、推荐保留项和空间估算供筛选时参考。请在确认删除前复核已选项目。应用会将删除请求提交给 iOS 照片，确认和删除操作遵循系统规则。</p>
+      <p>开启 iCloud 照片时，删除操作可能同步到使用同一 Apple 账户的其他设备。符合条件的项目通常可在系统照片的 <strong>最近删除</strong> 中恢复，最长保留 30 天，提前永久删除的项目除外。RollGleam 不提供备份服务，也无法恢复已永久删除的项目。请为希望保留的内容单独备份。 <a href="https://support.apple.com/zh-cn/104967" target="_blank" rel="noopener">Apple 删除和恢复照片说明</a></p>
+      <h2>压缩媒体</h2>
+      <p>压缩成功后，RollGleam 会将副本保存到系统相册，同时保留原件。压缩副本的画质或元数据可能随媒体类型和设置变化。压缩开始前显示的大小和节省空间为估算值。请检查实际副本后再决定是否删除原件。同时保留两份文件会占用两份文件的空间。</p>
+      <h2>RollGleam Pro</h2>
+      <p>RollGleam Pro 是在支持的 App Store 地区提供的可选订阅。购买前，请查看应用订阅页和 Apple 确认界面所示的套餐名称、权益、计费周期、价格及试用条款。优惠是否可用以及是否符合试用资格取决于 App Store 地区、Apple 账户和所选套餐。</p>
+      <p>确认付费购买后，Apple 会通过你的 Apple 账户收费。符合资格并选择免费试用时，如未取消，试用结束后将按所示价格转为付费订阅。付费订阅会依照 Apple 的条款自动续订，取消后停止自动续订。为避免试用结束后被收费，请至少提前 24 小时取消。续订日期及适用的价格调整以 App Store 显示为准。 <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple 媒体服务条款</a></p>
+      <ul>
+        <li><strong>取消或更改套餐。</strong> 在 iPhone 上打开 <strong>设置 → 你的姓名 → 订阅 → RollGleam</strong>。删除应用不会取消订阅。 <a href="https://support.apple.com/zh-cn/118428" target="_blank" rel="noopener">Apple 取消订阅说明</a></li>
+        <li><strong>恢复购买。</strong> 使用购买时的 Apple 账户，在 RollGleam 中点击 <strong>恢复购买</strong>。恢复操作会检查现有有效权益，不会新开一笔订阅。</li>
+        <li><strong>申请退款。</strong> App Store 收费可通过 Apple 的流程申请退款。退款资格取决于 Apple 的规则及适用于该笔购买的法律。 <a href="https://support.apple.com/zh-cn/118223" target="_blank" rel="noopener">Apple 退款说明</a></li>
+      </ul>
+      <h2>你的媒体和法定权利</h2>
+      <p>你保留对自己媒体内容的权利。请只处理你有权访问和修改的内容。照片权限、设备可用空间、受支持的媒体格式和 Apple 服务的可用性都可能影响功能。这些条款不限制适用法律赋予你的强制性消费者权利或救济。</p>
+      <h2>隐私和支持</h2>
+      <p>如对应用或本条款有疑问，请联系 <strong>lixy19068@gmail.com</strong>。隐私政策说明应用如何使用和保存信息。 <a href="./privacy.html">RollGleam 隐私政策</a></p>
+      <p>适用法律要求就重大变更发出通知时，我们会按要求通知。</p>
+    </article>
+    <article data-lang="ja">
+      <h1>RollGleam 利用規約</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>本規約は <strong>lingda-xia</strong> が提供するiPhone版RollGleamに適用されます。App Storeから入手したアプリの使用許諾には、Appleの標準エンドユーザ使用許諾契約が適用されます。本規約は、メディア整理ツールと任意のサブスクリプションについて説明します。 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple標準使用許諾契約</a></p>
+      <h2>メディアの確認と削除</h2>
+      <p>RollGleamはアクセスを許可された写真や動画を分析します。類似グループ、保存のおすすめ、容量の推定値は、ライブラリの確認に使えます。削除を確定する前に選択内容を確認してください。削除リクエストはiOSの「写真」に送られ、確認と削除はシステムのルールに従います。</p>
+      <p>iCloud写真がオンの場合、同じApple Accountを使用するほかの端末にも削除が同期されることがあります。対象の項目は、先に完全に削除しない限り「写真」の <strong>最近削除した項目</strong> から最長30日間復元できる場合があります。RollGleamはバックアップサービスではなく、完全に削除された項目は復元できません。残しておきたい項目は別途バックアップしてください。 <a href="https://support.apple.com/ja-jp/104967" target="_blank" rel="noopener">Appleの写真の削除と復元の案内</a></p>
+      <h2>メディアの圧縮</h2>
+      <p>圧縮に成功すると、RollGleamは別のコピーを「写真」に保存し、オリジナルを残します。コピーの品質やメタデータは、ファイルや設定によって異なる場合があります。圧縮前のファイル容量や削減量は推定値です。オリジナルの削除を決める前に、保存したコピーを確認してください。両方を残した場合は、両方の容量が必要です。</p>
+      <h2>RollGleam Pro</h2>
+      <p>RollGleam Proは、利用可能なApp Storeの地域で提供される任意のサブスクリプションです。購入前に、RollGleamとAppleの確認画面でプラン名、利用できる機能、請求期間、価格、無料トライアルの条件を確認してください。提供状況や対象資格は、地域、Apple Account、プランによって異なります。</p>
+      <p>有料購入を確定するとApple Accountに請求されます。対象の無料トライアルを利用した場合、キャンセルしない限り、終了後に表示された価格で有料プランに移行します。有料プランはAppleの条件に従って自動更新されます。無料トライアル終了後の請求を避けるには、終了の24時間以上前にキャンセルしてください。更新日や価格の変更はApp Storeで確認できます。 <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Appleメディアサービス利用規約</a></p>
+      <ul>
+        <li><strong>プランのキャンセルまたは変更。</strong> iPhoneで <strong>設定 → 自分の名前 → サブスクリプション → RollGleam</strong> を開きます。アプリを削除してもサブスクリプションは解約されません。 <a href="https://support.apple.com/ja-jp/118428" target="_blank" rel="noopener">Appleのキャンセル手順</a></li>
+        <li><strong>購入の復元。</strong> 購入時と同じApple Accountを使用し、RollGleamで <strong>購入を復元</strong> を選びます。有効な利用資格を確認する操作で、新たな購入は発生しません。</li>
+        <li><strong>返金の申請。</strong> App Storeの請求についてはAppleの返金手続きを利用してください。対象となるかどうかはAppleの規定と適用法によります。 <a href="https://support.apple.com/ja-jp/118223" target="_blank" rel="noopener">Appleの返金手順</a></li>
+      </ul>
+      <h2>メディアと法的権利</h2>
+      <p>メディアの権利は利用者に帰属します。アクセスや変更の権限があるメディアにのみアプリを使用してください。写真へのアクセス許可、端末の空き容量、対応形式、Appleのサービス状況によって機能の利用可否が変わることがあります。本規約は、適用法に基づく消費者の強行的な権利や救済を制限するものではありません。</p>
+      <h2>プライバシーとサポート</h2>
+      <p>アプリまたは本規約に関するお問い合わせは <strong>lixy19068@gmail.com</strong> までご連絡ください。情報の利用と保存についてはプライバシーポリシーをご覧ください。 <a href="./privacy.html">RollGleam プライバシーポリシー</a></p>
+      <p>重要な変更について、適用法が求める場合は通知します。</p>
+    </article>
+    <article data-lang="de">
+      <h1>Nutzungsbedingungen für RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>Diese Bedingungen gelten für RollGleam auf dem iPhone, bereitgestellt von <strong>lingda-xia</strong>. Beim Download aus dem App Store gilt für die App-Lizenz der Standard-Endbenutzer-Lizenzvertrag von Apple. Diese Bedingungen erläutern die Medienwerkzeuge und optionalen Abonnements. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standardlizenzvertrag von Apple</a></p>
+      <h2>Medien prüfen und löschen</h2>
+      <p>RollGleam analysiert die von dir freigegebenen Fotos und Videos. Gruppen ähnlicher Elemente, Empfehlungen und Schätzwerte helfen dir beim Prüfen. Kontrolliere die Auswahl vor dem Löschen. Die App übermittelt den Auftrag an „Fotos“, und iOS wendet seine eigenen Bestätigungs- und Löschregeln an.</p>
+      <p>Bei aktivierten iCloud-Fotos kann die Löschung auf andere Geräte mit demselben Apple Account übertragen werden. Geeignete Elemente lassen sich bis zu 30 Tage aus <strong>Zuletzt gelöscht</strong> wiederherstellen, sofern sie nicht zuvor endgültig gelöscht wurden. RollGleam ist kein Backup-Dienst und kann endgültig gelöschte Elemente nicht wiederherstellen. Sichere wichtige Dateien separat. <a href="https://support.apple.com/de-de/104967" target="_blank" rel="noopener">Apple-Hilfe zum Löschen und Wiederherstellen</a></p>
+      <h2>Medien komprimieren</h2>
+      <p>Nach erfolgreicher Komprimierung speichert RollGleam eine Kopie in „Fotos“ und behält das Original. Qualität und Metadaten der Kopie können je nach Medium und Einstellungen abweichen. Vorab angezeigte Dateigrößen und Speicherersparnisse sind Schätzungen. Prüfe die Kopie, bevor du über das Löschen des Originals entscheidest. Beide Dateien benötigen jeweils Speicherplatz.</p>
+      <h2>RollGleam Pro</h2>
+      <p>RollGleam Pro ist ein optionales Abonnement, das je nach App-Store-Region angeboten wird. Prüfe vor dem Kauf Tarif, enthaltene Funktionen, Abrechnungszeitraum, Preis und Testbedingungen in der App und auf dem Bestätigungsbildschirm von Apple. Verfügbarkeit und Teilnahme an einer Testphase hängen von deinem Store, deinem Apple Account und dem Tarif ab.</p>
+      <p>Apple belastet deinen Apple Account, wenn du einen kostenpflichtigen Kauf bestätigst. Eine berechtigte kostenlose Testphase geht am Ende zum angezeigten Preis in ein kostenpflichtiges Abonnement über, sofern du nicht kündigst. Kostenpflichtige Abonnements verlängern sich gemäß den Bedingungen von Apple automatisch. Kündige mindestens 24 Stunden vor Ende der Testphase, um eine Abbuchung zu vermeiden. Verlängerungstermine und Preisänderungen findest du im App Store. <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Nutzungsbedingungen der Apple-Mediendienste</a></p>
+      <ul>
+        <li><strong>Tarif kündigen oder ändern.</strong> Öffne am iPhone <strong>Einstellungen → dein Name → Abonnements → RollGleam</strong>. Das Löschen der App kündigt das Abonnement nicht. <a href="https://support.apple.com/de-de/118428" target="_blank" rel="noopener">Apple-Hilfe zur Kündigung</a></li>
+        <li><strong>Kauf wiederherstellen.</strong> Wähle <strong>Käufe wiederherstellen</strong> und verwende den Apple Account des ursprünglichen Kaufs. Dadurch wird ein aktiver Anspruch geprüft. Es entsteht kein neues Abonnement.</li>
+        <li><strong>Rückerstattung beantragen.</strong> Nutze für App-Store-Zahlungen das Verfahren von Apple. Die Voraussetzungen richten sich nach Apples Regeln und dem anwendbaren Recht. <a href="https://support.apple.com/de-de/118223" target="_blank" rel="noopener">Apple-Hilfe zur Rückerstattung</a></li>
+      </ul>
+      <h2>Deine Medien und Rechte</h2>
+      <p>Deine Medien bleiben dein Eigentum. Nutze die App nur mit Medien, auf die du zugreifen und die du bearbeiten darfst. Fotozugriff, freier Speicher, unterstützte Formate und Apple-Dienste können die Funktionen beeinflussen. Zwingende Verbraucherrechte und gesetzliche Rechtsbehelfe bleiben gewahrt.</p>
+      <h2>Datenschutz und Support</h2>
+      <p>Fragen zur App oder zu diesen Bedingungen kannst du an <strong>lixy19068@gmail.com</strong> schicken. In der Datenschutzerklärung erfährst du, wie die App Informationen nutzt und speichert. <a href="./privacy.html">Datenschutzerklärung für RollGleam</a></p>
+      <p>Über wesentliche Änderungen informieren wir dich, wenn das geltende Recht dies erfordert.</p>
+    </article>
+    <article data-lang="es">
+      <h1>Condiciones de uso de RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>Estas condiciones se aplican a RollGleam para iPhone, proporcionada por <strong>lingda-xia</strong>. Si descargas la app del App Store, su licencia se rige por el contrato estándar de licencia de usuario final de Apple. Estas condiciones explican las herramientas multimedia y las suscripciones opcionales. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licencia estándar de Apple</a></p>
+      <h2>Revisar y eliminar archivos</h2>
+      <p>RollGleam analiza las fotos y vídeos a los que permites el acceso. Los grupos de similitud, las sugerencias y las estimaciones de espacio ayudan a revisar la fototeca. Comprueba la selección antes de eliminar. La app envía la solicitud a Fotos de iOS, que aplica sus propias reglas de confirmación y eliminación.</p>
+      <p>Si usas Fotos en iCloud, las eliminaciones pueden sincronizarse con otros dispositivos de la misma cuenta de Apple. Los elementos aptos pueden recuperarse desde <strong>Eliminado recientemente</strong> durante un máximo de 30 días, salvo que los borres definitivamente antes. RollGleam no presta un servicio de copia de seguridad ni recupera elementos eliminados de forma permanente. Guarda por separado los archivos que quieras conservar. <a href="https://support.apple.com/es-es/104967" target="_blank" rel="noopener">Ayuda de Apple sobre eliminación y recuperación</a></p>
+      <h2>Comprimir archivos</h2>
+      <p>Si la compresión termina correctamente, la app guarda una copia en Fotos y conserva el original. La calidad y los metadatos pueden variar según el archivo y los ajustes. El tamaño y el ahorro mostrados antes de comprimir son estimaciones. Revisa la copia antes de decidir si borras el original. Conservar ambas versiones ocupa el espacio de ambas.</p>
+      <h2>RollGleam Pro</h2>
+      <p>RollGleam Pro es opcional y está sujeto a disponibilidad en tu región del App Store. Antes de comprar, revisa el plan, las funciones incluidas, el periodo de facturación, el precio y las condiciones de prueba que muestran RollGleam y la confirmación de Apple. La disponibilidad y la elegibilidad dependen de la tienda, tu cuenta de Apple y el plan.</p>
+      <p>Apple realiza el cargo en tu cuenta de Apple al confirmar una compra de pago. Una prueba gratuita apta se convierte al final en una suscripción de pago al precio indicado, salvo que la canceles. Los planes de pago se renuevan automáticamente conforme a las condiciones de Apple. Para evitar el cargo tras la prueba, cancela al menos 24 horas antes de que acabe. Consulta en el App Store la fecha de renovación y los cambios de precio. <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Condiciones de los servicios multimedia de Apple</a></p>
+      <ul>
+        <li><strong>Cancelar o cambiar un plan.</strong> En el iPhone, abre <strong>Ajustes → tu nombre → Suscripciones → RollGleam</strong>. Eliminar la app no cancela la suscripción. <a href="https://support.apple.com/es-es/118428" target="_blank" rel="noopener">Ayuda de Apple para cancelar</a></li>
+        <li><strong>Restaurar una compra.</strong> Usa <strong>Restaurar compras</strong> con la cuenta de Apple original. Se comprueban los derechos vigentes sin iniciar una nueva suscripción.</li>
+        <li><strong>Solicitar un reembolso.</strong> Usa el proceso de Apple para cargos del App Store. La elegibilidad depende de las reglas de Apple y de tu legislación aplicable. <a href="https://support.apple.com/es-es/118223" target="_blank" rel="noopener">Ayuda de Apple sobre reembolsos</a></li>
+      </ul>
+      <h2>Tus archivos y tus derechos</h2>
+      <p>Conservas la titularidad de tus archivos. Usa la app solo con contenido que puedas consultar y modificar. Las funciones dependen de los permisos de Fotos, el espacio, los formatos compatibles y la disponibilidad de los servicios de Apple. Estas condiciones no limitan los derechos ni recursos imperativos de los consumidores.</p>
+      <h2>Privacidad y soporte</h2>
+      <p>Escribe a <strong>lixy19068@gmail.com</strong> si tienes preguntas sobre la app o estas condiciones. La política de privacidad explica el uso y almacenamiento de la información. <a href="./privacy.html">Política de privacidad de RollGleam</a></p>
+      <p>Te avisaremos de cambios sustanciales cuando lo exija la normativa aplicable.</p>
+    </article>
+    <article data-lang="fr">
+      <h1>Conditions d’utilisation de RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>Ces conditions concernent RollGleam pour iPhone, fourni par <strong>lingda-xia</strong>. Si vous téléchargez l’app sur l’App Store, le contrat de licence utilisateur final standard d’Apple régit la licence. Ces conditions expliquent le fonctionnement des outils multimédias et des abonnements facultatifs. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licence standard d’Apple</a></p>
+      <h2>Examiner et supprimer des médias</h2>
+      <p>RollGleam analyse les photos et vidéos auxquelles vous lui donnez accès. Les regroupements, suggestions et estimations d’espace facilitent la vérification de la photothèque. Vérifiez votre sélection avant de supprimer. Votre demande est transmise à Photos, qui applique les règles de confirmation et de suppression d’iOS.</p>
+      <p>Si Photos iCloud est activé, une suppression peut se répercuter sur d’autres appareils utilisant le même compte Apple. Les éléments admissibles peuvent être récupérés dans <strong>Supprimées récemment</strong> pendant 30 jours au maximum, sauf suppression définitive préalable. RollGleam ne fournit pas de sauvegarde et ne restaure pas les éléments définitivement supprimés. Gardez une copie séparée de vos fichiers importants. <a href="https://support.apple.com/fr-fr/104967" target="_blank" rel="noopener">Aide Apple sur la suppression et la récupération</a></p>
+      <h2>Compresser des médias</h2>
+      <p>Si la compression réussit, RollGleam enregistre une nouvelle copie dans Photos et conserve l’original. La qualité et les métadonnées peuvent varier selon le fichier et les réglages. La taille et le gain d’espace affichés avant la compression sont des estimations. Vérifiez le résultat avant de décider de supprimer l’original. Les deux fichiers occupent chacun de l’espace.</p>
+      <h2>RollGleam Pro</h2>
+      <p>RollGleam Pro est un abonnement facultatif proposé selon la région de l’App Store. Avant l’achat, vérifiez l’offre, les fonctionnalités, la période de facturation, le prix et les conditions d’essai dans l’app et sur l’écran Apple. La disponibilité et l’éligibilité dépendent de la boutique, du compte Apple et de l’offre.</p>
+      <p>Apple débite votre compte Apple à la confirmation d’un achat payant. Sauf annulation, un essai gratuit éligible devient payant au prix indiqué à son terme. Les abonnements payants se renouvellent automatiquement selon les conditions d’Apple. Annulez au moins 24 heures avant la fin de l’essai pour éviter la facturation. Les dates de renouvellement et les changements de prix sont affichés dans l’App Store. <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Conditions des services multimédias d’Apple</a></p>
+      <ul>
+        <li><strong>Annuler ou modifier.</strong> Ouvrez <strong>Réglages → votre nom → Abonnements → RollGleam</strong> sur votre iPhone. Supprimer l’app ne résilie pas l’abonnement. <a href="https://support.apple.com/fr-fr/118428" target="_blank" rel="noopener">Aide Apple pour annuler</a></li>
+        <li><strong>Restaurer un achat.</strong> Touchez <strong>Restaurer les achats</strong> avec le compte Apple utilisé lors de l’achat. L’app vérifie le droit d’accès en cours sans démarrer un nouvel abonnement.</li>
+        <li><strong>Demander un remboursement.</strong> Suivez le processus Apple pour les frais App Store. L’éligibilité dépend des règles d’Apple et de la loi applicable. <a href="https://support.apple.com/fr-fr/118223" target="_blank" rel="noopener">Aide Apple pour les remboursements</a></li>
+      </ul>
+      <h2>Vos médias et vos droits</h2>
+      <p>Vous restez propriétaire de vos médias. Utilisez l’app uniquement avec des fichiers que vous avez le droit de consulter et de modifier. Les autorisations Photos, l’espace libre, les formats pris en charge et les services Apple peuvent affecter son fonctionnement. Ces conditions ne limitent aucun droit impératif ni recours légal des consommateurs.</p>
+      <h2>Confidentialité et assistance</h2>
+      <p>Écrivez à <strong>lixy19068@gmail.com</strong> pour toute question sur l’app ou ces conditions. La politique de confidentialité décrit l’utilisation et le stockage des informations. <a href="./privacy.html">Politique de confidentialité de RollGleam</a></p>
+      <p>Nous vous informerons des modifications importantes lorsque la loi applicable l’exige.</p>
+    </article>
+    <article data-lang="pt-BR">
+      <h1>Termos de Uso do RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>Estes termos se aplicam ao RollGleam para iPhone, oferecido por <strong>lingda-xia</strong>. Ao baixar pela App Store, a licença do app é regida pelo Contrato de Licença de Usuário Final Padrão da Apple. Estes termos explicam as ferramentas de mídia e assinaturas opcionais. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Contrato padrão de licença da Apple</a></p>
+      <h2>Revisar e apagar mídias</h2>
+      <p>O RollGleam analisa fotos e vídeos cujo acesso você autorizou. Grupos de itens parecidos, sugestões de quais manter e estimativas de espaço facilitam a revisão. Confirme a seleção antes de apagar. O app envia a solicitação ao Fotos do iOS, que aplica as próprias regras de confirmação e exclusão.</p>
+      <p>Com Fotos do iCloud ativado, a exclusão pode ser sincronizada com outros dispositivos na mesma Conta Apple. Itens elegíveis podem ser recuperados na pasta <strong>Apagados</strong> por até 30 dias, a menos que sejam apagados permanentemente antes. O RollGleam não é um serviço de backup e não restaura arquivos apagados permanentemente. Guarde uma cópia separada do que deseja preservar. <a href="https://support.apple.com/pt-br/104967" target="_blank" rel="noopener">Ajuda da Apple para apagar e recuperar fotos</a></p>
+      <h2>Comprimir mídias</h2>
+      <p>Quando a compressão é concluída, o RollGleam salva uma cópia no Fotos e mantém o original. Qualidade e metadados podem variar de acordo com o arquivo e os ajustes. Tamanhos e economias de espaço exibidos antes de comprimir são estimativas. Confira a cópia antes de decidir se apaga o original. Manter ambos ocupa o espaço das duas versões.</p>
+      <h2>RollGleam Pro</h2>
+      <p>O RollGleam Pro é uma assinatura opcional quando disponível na sua região da App Store. Antes de comprar, confira o plano, os recursos, o período de cobrança, o preço e as condições de teste no app e na confirmação da Apple. A oferta e a elegibilidade ao teste dependem da loja, da sua Conta Apple e do plano.</p>
+      <p>A Apple cobra sua Conta Apple ao confirmar uma compra paga. Se um teste grátis elegível chegar ao fim sem cancelamento, a assinatura passa a ser paga no valor informado. Assinaturas pagas se renovam automaticamente conforme as condições da Apple, salvo cancelamento. Para evitar a cobrança após o teste, cancele com pelo menos 24 horas de antecedência. Consulte a App Store para ver datas de renovação e alterações de preço. <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Termos dos Serviços de Mídia da Apple</a></p>
+      <ul>
+        <li><strong>Cancelar ou alterar um plano.</strong> No iPhone, acesse <strong>Ajustes → seu nome → Assinaturas → RollGleam</strong>. Apagar o app não cancela a assinatura. <a href="https://support.apple.com/pt-br/118428" target="_blank" rel="noopener">Instruções de cancelamento da Apple</a></li>
+        <li><strong>Restaurar uma compra.</strong> Use <strong>Restaurar compras</strong> no RollGleam com a Conta Apple usada na compra. O app verifica um acesso vigente sem iniciar outra assinatura.</li>
+        <li><strong>Pedir reembolso.</strong> Use o processo da Apple para cobranças da App Store. A elegibilidade depende das regras da Apple e da legislação aplicável à compra. <a href="https://support.apple.com/pt-br/118223" target="_blank" rel="noopener">Instruções de reembolso da Apple</a></li>
+      </ul>
+      <h2>Suas mídias e seus direitos</h2>
+      <p>Você conserva a titularidade das suas mídias. Use o app apenas com arquivos que você tenha autorização para acessar e modificar. Permissões do Fotos, armazenamento, formatos e disponibilidade dos serviços da Apple podem afetar os recursos. Estes termos preservam os direitos e recursos obrigatórios do consumidor conforme a lei aplicável.</p>
+      <h2>Privacidade e suporte</h2>
+      <p>Em caso de dúvida sobre o app ou os termos, escreva para <strong>lixy19068@gmail.com</strong>. A política de privacidade explica como o app usa e guarda informações. <a href="./privacy.html">Política de Privacidade do RollGleam</a></p>
+      <p>Avisaremos sobre alterações relevantes quando a lei aplicável exigir.</p>
+    </article>
+
+    <footer>
+      <span>RollGleam · lingda-xia</span>
+      <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
+    </footer>
+  </div>
+  <script>
+    var supported = ["en", "zh-Hans", "ja", "de", "es", "fr", "pt-BR"];
+    function setLang(lang) {
+      if (supported.indexOf(lang) === -1) lang = "en";
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang;
+      supported.forEach(function(c) {
+        var el = document.getElementById("btn-" + c);
+        if (el) el.classList.toggle("active", c === lang);
+      });
+      try { localStorage.setItem("rollgleam_lang", lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem("rollgleam_lang"); } catch (e) {}
+      if (saved && supported.indexOf(saved) !== -1) { setLang(saved); return; }
+      var nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("zh")) setLang("zh-Hans");
+      else if (nav.startsWith("ja")) setLang("ja");
+      else if (nav.startsWith("de")) setLang("de");
+      else if (nav.startsWith("es")) setLang("es");
+      else if (nav.startsWith("fr")) setLang("fr");
+      else if (nav.startsWith("pt")) setLang("pt-BR");
+      else setLang("en");
+    })();
+  </script>
+</body>
+</html>

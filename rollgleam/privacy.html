@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RollGleam · Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0c090a;
+      --surface: #171214;
+      --line: #332226;
+      --text: #f7f2ef;
+      --muted: #b6a5a9;
+      --accent: #9b0f22;
+      --accent-bright: #ff4f64;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top center, rgba(155, 15, 34, 0.18), transparent 40%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    article {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 22px; }
+    h2 { font-size: 17px; font-weight: 650; margin: 22px 0 8px; color: var(--text); }
+    p, li { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    strong { color: var(--text); }
+    a { color: var(--accent-bright); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display: block; }
+    html[data-active-lang="ja"] [data-lang="ja"] { display: block; }
+    html[data-active-lang="de"] [data-lang="de"] { display: block; }
+    html[data-active-lang="es"] [data-lang="es"] { display: block; }
+    html[data-active-lang="fr"] [data-lang="fr"] { display: block; }
+    html[data-active-lang="pt-BR"] [data-lang="pt-BR"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="./">← RollGleam Support</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh-Hans" onclick="setLang('zh-Hans')">中文</button>
+        <button type="button" id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button type="button" id="btn-pt-BR" onclick="setLang('pt-BR')">PT</button>
+      </div>
+    </div>
+
+    <article data-lang="en">
+      <h1>RollGleam Privacy Policy</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>RollGleam helps you review and compress photos and videos on iPhone. This policy explains what the app accesses, why it uses that information, and how you can control access. The app is provided by <strong>lingda-xia</strong>.</p>
+      <h2>Photos and videos</h2>
+      <p>RollGleam asks for permission to access your Photos library. If you grant limited access, the app can work only with the photos and videos you make available. You can change or withdraw access under <strong>Settings → Privacy &amp; Security → Photos → RollGleam</strong>.</p>
+      <p>The app analyzes authorized photos and videos on your device to find items such as duplicates, similar photos, screenshots, and large videos. It may read media identifiers, file sizes, dimensions, dates, and durations, and generate thumbnails and comparison signatures. This information helps the app group items, display previews, estimate storage use, and resume an interrupted scan. RollGleam does not send your media or scan results to its developer.</p>
+      <p>If you allow the app to fetch an item stored in iCloud, iOS retrieves it through Apple Photos. This can use mobile data. When iOS completes an approved deletion or RollGleam saves a compressed copy, the change takes effect in your Photos library. iCloud Photos may sync that change according to your Apple settings. Compressed photos can retain attributes from the original, including the capture date and any location attached to the photo. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></p>
+      <h2>Device and app information</h2>
+      <p>RollGleam reads your device’s total and available storage to display capacity and check whether there is room to compress media. It reads the app version and build number for the settings screen and stores preferences such as whether you have completed onboarding. These operations take place on your device.</p>
+      <h2>App Store purchases</h2>
+      <p>RollGleam has no separate account sign-in. Apple handles App Store purchases and subscription payments. When you view plans, subscribe, or restore purchases, RollGleam uses Apple’s StoreKit service. The app reads information such as the product identifier, transaction status, and expiry or renewal details to show the current offer and verify your access. RollGleam does not receive your payment card number or Apple Account password. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></p>
+      <h2>Support and disclosure</h2>
+      <p>If you contact us, we receive your email address, message, and any attachments you choose to share. We use them to answer your request and resolve the issue. Please avoid sending private photos, passwords, or payment details.</p>
+      <p>RollGleam does not sell personal information or use it for targeted advertising. We may disclose support information if required by law.</p>
+      <h2>Retention and deletion</h2>
+      <p>The app keeps its scan index, thumbnails, settings, and records of recent deletion or compression tasks on the device to support previews and task recovery. The app manages its cache and replaces or removes older records as it runs. You can remove the local app data by choosing <strong>Delete App</strong> in iOS. Photos and compressed copies saved in Photos, iCloud data, and App Store subscriptions are managed separately.</p>
+      <p>We retain information sent to support only as long as needed to handle your request, resolve a related dispute, or meet a legal obligation. To request deletion of information you sent us, contact the address below. Use iOS Settings to withdraw photo access and the Apple Account controls to manage data held by Apple. <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Apple Data and Privacy</a></p>
+      <h2>Your rights and how to contact us</h2>
+      <p>Depending on applicable law, you may have rights to access, correct, delete, or receive a copy of personal information we hold, restrict or object to its use, and complain to a privacy regulator. Where EU or UK data protection law applies, we use support information to provide requested assistance, pursue our legitimate interest in resolving app issues, or comply with legal obligations, as applicable.</p>
+      <p>For privacy questions or requests, contact <strong>lixy19068@gmail.com</strong>. If a material change requires notice under applicable law, we will provide that notice.</p>
+    </article>
+    <article data-lang="zh-Hans">
+      <h1>RollGleam 隐私政策</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>RollGleam 帮助你在 iPhone 上筛选、整理和压缩照片与视频。本政策说明应用访问哪些信息、如何使用这些信息，以及你可以怎样管理访问权限。应用由 <strong>lingda-xia</strong> 提供。</p>
+      <h2>照片和视频</h2>
+      <p>RollGleam 会请求访问系统相册的权限。如果你只授权选定的照片和视频，应用仅能处理你授权的项目。你可以在 <strong>设置 → 隐私与安全性 → 照片 → RollGleam</strong> 修改或撤回权限。</p>
+      <p>应用在你的设备上分析已授权的照片和视频，识别重复项、相似照片、屏幕截图和大视频等。应用可能读取媒体标识、文件大小、尺寸、日期和时长，并生成缩略图与用于比较的特征。这些信息用于归类、展示预览、估算占用空间和继续中断的扫描。RollGleam 不会将媒体内容或扫描结果发送给应用开发者。</p>
+      <p>如果你允许获取仅存储在 iCloud 的项目，iOS 会通过 Apple 照片服务下载，可能消耗移动数据流量。iOS 完成你确认的删除，或 RollGleam 成功保存压缩副本后，变更会写入系统相册。iCloud 照片可能按照你的 Apple 设置同步这些变更。照片压缩副本可能沿用原件的拍摄日期、照片中已有的位置信息等属性。 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a></p>
+      <h2>设备和应用信息</h2>
+      <p>RollGleam 读取设备的总容量和可用容量，以展示存储空间并检查是否有足够空间压缩文件。应用读取版本和构建号供设置页显示，并保存是否完成首次引导等偏好。这些操作都在你的设备上进行。</p>
+      <h2>App Store 购买</h2>
+      <p>RollGleam 无需注册独立账户。App Store 购买和订阅付款由 Apple 处理。当你查看套餐、订阅或恢复购买时，RollGleam 使用 Apple 的 StoreKit 服务。应用读取商品标识、交易状态、到期或续订信息，用于展示当前报价并验证会员权益。RollGleam 不会收到你的银行卡号或 Apple 账户密码。 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a></p>
+      <h2>支持和信息披露</h2>
+      <p>主动联系我们时，我们会收到你的电子邮箱地址、消息和你选择附加的文件。我们使用这些信息回复请求、处理问题。请避免发送私人照片、密码或付款资料。</p>
+      <p>RollGleam 不会出售个人信息，也不会将个人信息用于定向广告。法律要求时，我们可能依法披露你发送给支持团队的信息。</p>
+      <h2>保留和删除</h2>
+      <p>应用在设备上保存扫描索引、缩略图、设置以及近期删除或压缩任务的记录，以支持预览和任务恢复。应用在运行时管理缓存，并替换或清理旧记录。选择 iOS 的 <strong>删除 App</strong> 可以移除本机的应用数据。相册中已保存的照片和压缩副本、iCloud 数据及 App Store 订阅需分别管理。</p>
+      <p>你主动发送给支持团队的信息，仅在处理请求、解决相关争议或履行法定义务所需的期间内保留。如需删除你曾发送给我们的信息，可通过下方邮箱提出请求。你可以通过 iOS 设置撤回相册权限，并通过 Apple 账户管理由 Apple 持有的数据。 <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Apple 数据与隐私</a></p>
+      <h2>你的权利和联系方式</h2>
+      <p>根据适用法律，你可能有权访问、更正、删除或获取我们所持个人信息的副本，限制或反对处理，并向隐私监管机构投诉。欧盟或英国的数据保护法适用时，我们会根据具体情况，为提供你请求的协助、基于解决应用问题的正当利益，或为履行法定义务处理支持信息。</p>
+      <p>如有隐私问题或希望行使权利，请联系 <strong>lixy19068@gmail.com</strong>。适用法律要求就重大变更发出通知时，我们会按要求通知。</p>
+    </article>
+    <article data-lang="ja">
+      <h1>RollGleam プライバシーポリシー</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>RollGleamは、iPhoneで写真や動画を確認し、圧縮するためのアプリです。本ポリシーでは、アクセスする情報、その利用目的、アクセスの管理方法を説明します。アプリは <strong>lingda-xia</strong> が提供します。</p>
+      <h2>写真と動画</h2>
+      <p>RollGleamは「写真」ライブラリへのアクセス許可を求めます。アクセスを制限した場合は、許可した項目だけを利用します。許可は <strong>設定 → プライバシーとセキュリティ → 写真 → RollGleam</strong> で変更または取り消しできます。</p>
+      <p>許可された写真や動画を端末上で分析し、重複や類似した写真、スクリーンショット、容量の大きな動画などを探します。メディアの識別子、ファイル容量、サイズ、日付、再生時間を読み取り、サムネイルや比較用の特徴データを生成することがあります。これらは項目の分類、プレビューの表示、使用容量の見積もり、中断したスキャンの再開に利用します。写真や動画、その分析結果がアプリ開発者に送信されることはありません。</p>
+      <p>iCloud上の項目の取得を許可すると、iOSがAppleの「写真」を通じて取得します。モバイルデータ通信を使用する場合があります。確認済みの削除が完了したり、圧縮したコピーを保存したりすると、「写真」ライブラリに反映されます。iCloud写真を利用している場合は、設定に応じて変更が同期されます。圧縮した写真には、元の撮影日や写真に付随する位置情報が残る場合があります。 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleのプライバシーポリシー</a></p>
+      <h2>端末とアプリの情報</h2>
+      <p>RollGleamは、端末の総容量と空き容量を読み取って表示し、圧縮に必要な空きがあるか確認します。設定画面の表示用にアプリのバージョンとビルド番号を読み取り、初回ガイドの完了などの設定を保存します。これらの処理は端末内で行います。</p>
+      <h2>App Storeでの購入</h2>
+      <p>RollGleam専用のアカウントは不要です。App Storeでの購入やサブスクリプションの支払いはAppleが処理します。プラン表示、購入、購入の復元にはAppleのStoreKitを使用します。商品識別子、取引状況、有効期限や更新情報などを読み取り、プランを表示し、利用資格を確認します。RollGleamは、カード番号やApple Accountのパスワードを受け取りません。 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleのプライバシーポリシー</a></p>
+      <h2>サポートと開示</h2>
+      <p>お問い合わせの際は、メールアドレス、メッセージ、送付された添付ファイルを受け取ります。これらは回答や問題の解決に利用します。私的な写真、パスワード、支払い情報の送信はお控えください。</p>
+      <p>RollGleamは個人情報を販売せず、ターゲティング広告にも使用しません。法令により求められる場合は、サポート情報を開示することがあります。</p>
+      <h2>保持と削除</h2>
+      <p>アプリはプレビュー表示やタスクの復旧のため、スキャンのインデックス、サムネイル、設定、最近の削除・圧縮の記録を端末に保存します。キャッシュを管理し、古い記録を置き換えたり削除したりします。iOSで <strong>アプリを削除</strong> を選ぶと、端末内のアプリデータを削除できます。「写真」に保存した項目、iCloudのデータ、App Storeのサブスクリプションはそれぞれ個別に管理されます。</p>
+      <p>サポート情報は、対応、関連する紛争の解決、法的義務の履行に必要な期間だけ保持します。送付した情報の削除は下記のメールで申請できます。写真へのアクセス許可はiOSの設定で取り消すことができます。Appleが保持する情報はApple Accountから管理できます。 <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Appleのデータとプライバシー</a></p>
+      <h2>権利とお問い合わせ</h2>
+      <p>適用される法律に応じて、当社が保持する個人情報の開示、訂正、削除、写しの取得、処理の制限や異議申立て、監督機関への苦情申立てができる場合があります。EUまたは英国のデータ保護法が適用される場合、依頼されたサポートの提供、アプリの問題解決に関する正当な利益、または法的義務の履行のためにサポート情報を処理します。</p>
+      <p>プライバシーに関するお問い合わせや申請は <strong>lixy19068@gmail.com</strong> までご連絡ください。重要な変更について、適用法が求める場合は通知します。</p>
+    </article>
+    <article data-lang="de">
+      <h1>Datenschutzerklärung für RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>Mit RollGleam kannst du Fotos und Videos auf dem iPhone prüfen und komprimieren. Diese Erklärung beschreibt, auf welche Informationen die App zugreift, wofür sie sie nutzt und wie du den Zugriff steuerst. Die App wird von <strong>lingda-xia</strong> bereitgestellt.</p>
+      <h2>Fotos und Videos</h2>
+      <p>RollGleam bittet um Zugriff auf deine Fotomediathek. Bei eingeschränkter Freigabe verarbeitet die App nur die von dir freigegebenen Elemente. Du kannst die Freigabe unter <strong>Einstellungen → Datenschutz &amp; Sicherheit → Fotos → RollGleam</strong> ändern oder widerrufen.</p>
+      <p>Freigegebene Fotos und Videos werden auf deinem Gerät analysiert, um etwa doppelte und ähnliche Fotos, Screenshots und große Videos zu finden. Die App kann Medienkennungen, Dateigrößen, Abmessungen, Datumsangaben und Laufzeiten lesen sowie Vorschaubilder und Vergleichsmerkmale erzeugen. So kann sie Elemente gruppieren, Vorschauen zeigen, den Speicherbedarf schätzen und unterbrochene Scans fortsetzen. RollGleam übermittelt deine Medien oder Scanergebnisse nicht an den Entwickler.</p>
+      <p>Erlaubst du den Abruf eines in iCloud gespeicherten Elements, lädt iOS es über Apple Fotos. Dabei können mobile Daten anfallen. Nach einer bestätigten Löschung oder dem Speichern einer komprimierten Kopie wird deine Fotomediathek aktualisiert. iCloud-Fotos kann diese Änderung gemäß deinen Einstellungen synchronisieren. Komprimierte Fotos können das Aufnahmedatum und einen im Original hinterlegten Ort übernehmen. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></p>
+      <h2>Geräte- und App-Informationen</h2>
+      <p>RollGleam liest den gesamten und freien Gerätespeicher, um die Kapazität anzuzeigen und den Platz für eine Komprimierung zu prüfen. Die App liest Version und Buildnummer für die Einstellungen und speichert etwa, ob du die Einführung abgeschlossen hast. Das geschieht auf deinem Gerät.</p>
+      <h2>Käufe im App Store</h2>
+      <p>RollGleam erfordert kein eigenes Konto. Apple wickelt Käufe und Abonnementzahlungen ab. Beim Anzeigen von Tarifen, Abonnieren oder Wiederherstellen nutzt die App StoreKit. Sie liest zum Beispiel Produktkennungen, Transaktionsstatus und Informationen zu Ablauf oder Verlängerung, um Tarife anzuzeigen und deinen Zugriff zu prüfen. RollGleam erhält weder deine Kartennummer noch das Passwort deines Apple Accounts. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></p>
+      <h2>Support und Offenlegung</h2>
+      <p>Wenn du uns kontaktierst, erhalten wir deine E-Mail-Adresse, Nachricht und die von dir angehängten Dateien. Wir verwenden diese Informationen, um deine Anfrage zu bearbeiten. Bitte sende keine privaten Fotos, Passwörter oder Zahlungsdaten.</p>
+      <p>RollGleam verkauft keine personenbezogenen Daten und nutzt sie nicht für zielgerichtete Werbung. Wir können Supportinformationen offenlegen, wenn wir gesetzlich dazu verpflichtet sind.</p>
+      <h2>Aufbewahrung und Löschung</h2>
+      <p>Die App speichert Scanindex, Vorschaubilder, Einstellungen sowie Protokolle aktueller Lösch- und Komprimierungsvorgänge auf deinem Gerät. Das dient der Vorschau und dem Wiederaufnehmen von Aufgaben. Die App verwaltet den Cache und ersetzt oder entfernt ältere Einträge. Du kannst lokale App-Daten mit <strong>App löschen</strong> in iOS entfernen. In „Fotos“ gespeicherte Medien, iCloud-Daten und Abonnements werden separat verwaltet.</p>
+      <p>Wir bewahren Supportdaten so lange auf, wie es für deine Anfrage, einen damit zusammenhängenden Streitfall oder gesetzliche Pflichten erforderlich ist. Die Löschung der von dir übermittelten Daten kannst du unten per E-Mail beantragen. Den Fotozugriff kannst du in den Einstellungen widerrufen. Bei Apple gespeicherte Daten verwaltest du über deinen Apple Account. <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Apple Daten und Datenschutz</a></p>
+      <h2>Deine Rechte und Kontakt</h2>
+      <p>Je nach geltendem Recht kannst du Zugang zu personenbezogenen Daten, Berichtigung, Löschung oder eine Kopie verlangen, die Verarbeitung einschränken oder ihr widersprechen und dich bei einer Datenschutzbehörde beschweren. Gilt das Datenschutzrecht der EU oder des Vereinigten Königreichs, verarbeiten wir Supportdaten für die von dir angefragte Hilfe, aufgrund unseres berechtigten Interesses an der Fehlerbehebung oder zur Erfüllung gesetzlicher Pflichten.</p>
+      <p>Schreibe bei Datenschutzfragen an <strong>lixy19068@gmail.com</strong>. Über wesentliche Änderungen informieren wir dich, wenn das geltende Recht dies erfordert.</p>
+    </article>
+    <article data-lang="es">
+      <h1>Política de privacidad de RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>RollGleam te ayuda a revisar y comprimir fotos y vídeos en el iPhone. Esta política explica a qué información accede la app, para qué la usa y cómo puedes controlar el acceso. La app es proporcionada por <strong>lingda-xia</strong>.</p>
+      <h2>Fotos y vídeos</h2>
+      <p>RollGleam solicita acceso a tu fototeca. Con acceso limitado, solo puede utilizar los elementos que autorices. Cambia o retira el permiso en <strong>Ajustes → Privacidad y seguridad → Fotos → RollGleam</strong>.</p>
+      <p>El análisis se realiza en tu dispositivo. Sirve para detectar, por ejemplo, duplicados, fotos similares, capturas y vídeos grandes. La app puede leer identificadores, tamaños, dimensiones, fechas y duraciones, y generar miniaturas y firmas para comparar archivos. Así puede agrupar elementos, mostrar vistas previas, estimar el espacio ocupado y reanudar análisis interrumpidos. RollGleam no envía tus archivos multimedia ni los resultados del análisis a su desarrollador.</p>
+      <p>Si autorizas obtener un elemento de iCloud, iOS lo descarga a través de Fotos de Apple. La descarga puede consumir datos móviles. Al completarse una eliminación confirmada o guardarse una copia comprimida, el cambio se refleja en Fotos. Fotos en iCloud puede sincronizarlo según tus ajustes. Las fotos comprimidas pueden conservar la fecha de captura y la ubicación asociada al original. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política de privacidad de Apple</a></p>
+      <h2>Información del dispositivo y de la app</h2>
+      <p>RollGleam lee el almacenamiento total y disponible para mostrar la capacidad y comprobar si hay espacio para comprimir. La app lee su versión y su número de compilación para mostrarlos en Ajustes y guarda preferencias, como si completaste la introducción. Estas operaciones se realizan en el dispositivo.</p>
+      <h2>Compras del App Store</h2>
+      <p>RollGleam no requiere una cuenta propia. Apple gestiona las compras y los pagos. Al consultar planes, suscribirte o restaurar compras, la app usa StoreKit. Lee, por ejemplo, el identificador del producto, el estado de la transacción y los datos de caducidad o renovación para mostrar la oferta vigente y verificar el acceso. RollGleam no recibe tu número de tarjeta ni la contraseña de tu cuenta de Apple. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política de privacidad de Apple</a></p>
+      <h2>Soporte y divulgación</h2>
+      <p>Si nos contactas, recibimos tu correo, tu mensaje y los archivos adjuntos que decidas compartir. Usamos esa información para responder y resolver tu solicitud. Evita enviar fotos privadas, contraseñas o datos de pago.</p>
+      <p>RollGleam no vende información personal ni la usa para publicidad dirigida. Podemos divulgar información de soporte cuando la ley lo exija.</p>
+      <h2>Conservación y eliminación</h2>
+      <p>La app guarda en el dispositivo el índice de análisis, las miniaturas, los ajustes y los registros de operaciones recientes de eliminación o compresión. Los usa para mostrar vistas previas y recuperar tareas. Administra la caché y reemplaza o elimina registros antiguos. Puedes borrar los datos locales con <strong>Eliminar app</strong> en iOS. Las fotos y las copias guardadas en Fotos, los datos de iCloud y las suscripciones se gestionan por separado.</p>
+      <p>Conservamos los datos de soporte el tiempo necesario para responder, resolver una disputa relacionada o cumplir una obligación legal. Puedes solicitar la eliminación de lo que nos enviaste mediante el correo indicado abajo. Retira el acceso a Fotos en Ajustes y gestiona los datos de Apple con los controles de tu cuenta de Apple. <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Datos y privacidad de Apple</a></p>
+      <h2>Derechos y contacto</h2>
+      <p>Según la ley aplicable, puedes tener derecho a acceder a la información personal que poseemos, rectificarla, eliminarla, obtener una copia, limitar su uso, oponerte al tratamiento o presentar una reclamación ante una autoridad de protección de datos. Si se aplica la normativa de la UE o del Reino Unido, tratamos los datos de soporte para atender tu solicitud, por nuestro interés legítimo en resolver incidencias o para cumplir obligaciones legales, según corresponda.</p>
+      <p>Para consultas y solicitudes de privacidad, escribe a <strong>lixy19068@gmail.com</strong>. Te avisaremos de cambios sustanciales cuando lo exija la normativa aplicable.</p>
+    </article>
+    <article data-lang="fr">
+      <h1>Politique de confidentialité de RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>RollGleam permet de vérifier et de compresser des photos et vidéos sur iPhone. Cette politique décrit les informations auxquelles l’app accède, leur utilisation et vos choix. L’app est fournie par <strong>lingda-xia</strong>.</p>
+      <h2>Photos et vidéos</h2>
+      <p>RollGleam demande votre autorisation pour accéder à Photos. Si l’accès est limité, l’app utilise uniquement les éléments que vous rendez accessibles. Modifiez ou retirez cette autorisation dans <strong>Réglages → Confidentialité et sécurité → Photos → RollGleam</strong>.</p>
+      <p>Vos photos et vidéos autorisées sont analysées sur votre appareil pour repérer notamment les doublons, les photos similaires, les captures d’écran et les vidéos volumineuses. L’app peut lire les identifiants, tailles, dimensions, dates et durées des fichiers et produire des vignettes et des signatures de comparaison. Elle s’en sert pour regrouper les éléments, afficher les aperçus, estimer l’espace occupé et reprendre une analyse interrompue. RollGleam ne transmet ni vos médias ni les résultats de l’analyse à son développeur.</p>
+      <p>Si vous autorisez l’accès à un élément dans iCloud, iOS le récupère via Photos d’Apple, ce qui peut utiliser des données mobiles. Une suppression confirmée ou l’enregistrement d’une copie compressée modifie votre photothèque. Photos iCloud peut synchroniser ce changement selon vos réglages. Les copies compressées de photos peuvent conserver la date et le lieu de prise de vue associés à l’original. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Politique de confidentialité d’Apple</a></p>
+      <h2>Informations sur l’appareil et l’app</h2>
+      <p>RollGleam lit l’espace total et disponible pour l’afficher et vérifier la place nécessaire à la compression. L’app lit les numéros de version et de build pour les réglages et enregistre des préférences telles que la fin de la prise en main. Ces opérations se déroulent sur votre appareil.</p>
+      <h2>Achats dans l’App Store</h2>
+      <p>RollGleam ne nécessite pas de compte distinct. Apple gère les achats et les paiements. Pour consulter les offres, vous abonner ou restaurer des achats, l’app utilise StoreKit. Elle lit notamment l’identifiant du produit, l’état de la transaction et les données d’expiration ou de renouvellement pour afficher l’offre et vérifier votre accès. RollGleam ne reçoit ni votre numéro de carte bancaire ni le mot de passe de votre compte Apple. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Politique de confidentialité d’Apple</a></p>
+      <h2>Assistance et divulgation</h2>
+      <p>Si vous nous contactez, nous recevons votre adresse e-mail, votre message et les pièces jointes que vous choisissez d’envoyer. Nous les utilisons pour traiter votre demande. Évitez d’envoyer des photos privées, des mots de passe ou des données de paiement.</p>
+      <p>RollGleam ne vend aucune donnée personnelle et ne l’utilise pas pour la publicité ciblée. Nous pouvons communiquer des informations d’assistance si la loi l’exige.</p>
+      <h2>Conservation et suppression</h2>
+      <p>L’app conserve sur l’appareil un index d’analyse, des vignettes, des réglages et des résultats de suppressions ou de compressions récentes. Cela permet de montrer les aperçus et de retrouver les tâches interrompues. L’app gère le cache et remplace ou efface les anciens enregistrements. <strong>Supprimer l’app</strong> dans iOS retire les données locales. Les éléments enregistrés dans Photos, les données iCloud et les abonnements restent gérés séparément.</p>
+      <p>Les informations envoyées à l’assistance sont conservées le temps de traiter votre demande, de résoudre un litige lié ou de respecter une obligation légale. Vous pouvez demander leur suppression à l’adresse ci-dessous. Retirez l’accès à Photos dans Réglages et gérez les données détenues par Apple via votre compte Apple. <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Données et confidentialité Apple</a></p>
+      <h2>Droits et contact</h2>
+      <p>Selon la loi applicable, vous pouvez avoir le droit d’accéder à vos données personnelles, de les rectifier, de les effacer, d’en obtenir une copie, de limiter leur traitement ou de vous y opposer, et de saisir une autorité de protection des données. Lorsque le droit de l’UE ou du Royaume-Uni s’applique, nous traitons les informations d’assistance pour répondre à votre demande, dans notre intérêt légitime à résoudre les problèmes de l’app ou pour respecter nos obligations légales.</p>
+      <p>Pour vos demandes de confidentialité, écrivez à <strong>lixy19068@gmail.com</strong>. Nous vous informerons des modifications importantes lorsque la loi applicable l’exige.</p>
+    </article>
+    <article data-lang="pt-BR">
+      <h1>Política de Privacidade do RollGleam</h1>
+      <div class="meta">RollGleam · lingda-xia · <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a></div>
+      <p>O RollGleam ajuda você a revisar e comprimir fotos e vídeos no iPhone. Esta política explica quais informações o app acessa, por que as usa e como você controla esse acesso. O app é oferecido por <strong>lingda-xia</strong>.</p>
+      <h2>Fotos e vídeos</h2>
+      <p>O RollGleam solicita acesso à sua fototeca. Com acesso limitado, o app trabalha apenas com os itens que você disponibilizar. Altere ou revogue a permissão em <strong>Ajustes → Privacidade e Segurança → Fotos → RollGleam</strong>.</p>
+      <p>As fotos e os vídeos autorizados são analisados no seu dispositivo para encontrar duplicatas, fotos parecidas, capturas de tela e vídeos grandes, por exemplo. O app pode ler identificadores, tamanhos, dimensões, datas e durações, além de gerar miniaturas e assinaturas para comparação. Isso permite agrupar itens, mostrar prévias, estimar espaço e retomar análises interrompidas. O RollGleam não envia mídias nem resultados da análise ao desenvolvedor.</p>
+      <p>Se você autorizar o acesso a um item do iCloud, o iOS o baixa pelo app Fotos da Apple. Isso pode usar dados móveis. Ao concluir uma exclusão confirmada ou salvar uma cópia comprimida, a alteração aparece na fototeca. O Fotos do iCloud pode sincronizá-la conforme seus ajustes. Cópias de fotos podem conservar a data da captura e a localização associada à foto original. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política de Privacidade da Apple</a></p>
+      <h2>Informações do dispositivo e do app</h2>
+      <p>O RollGleam lê o espaço total e disponível para mostrar a capacidade do dispositivo e verificar se há espaço para comprimir arquivos. O app lê a versão e o número de compilação para a tela de ajustes e salva preferências, como a conclusão da introdução. Essas operações acontecem no dispositivo.</p>
+      <h2>Compras na App Store</h2>
+      <p>O RollGleam não exige conta própria. A Apple processa as compras e os pagamentos. O app usa o StoreKit para mostrar planos, contratar assinaturas ou restaurar compras. Lê informações como identificador do produto, status da transação e dados de vencimento ou renovação para mostrar a oferta e verificar seu acesso. O RollGleam não recebe seu número de cartão nem a senha da sua Conta Apple. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política de Privacidade da Apple</a></p>
+      <h2>Suporte e divulgação</h2>
+      <p>Se você entrar em contato conosco, receberemos seu e-mail, sua mensagem e os anexos que escolher compartilhar. Usamos essas informações para atender à sua solicitação. Evite enviar fotos privadas, senhas ou dados de pagamento.</p>
+      <p>O RollGleam não vende dados pessoais nem os utiliza para publicidade direcionada. Podemos divulgar dados enviados ao suporte quando exigido por lei.</p>
+      <h2>Retenção e exclusão</h2>
+      <p>O app guarda no dispositivo o índice da análise, as miniaturas, os ajustes e os registros de exclusões ou compressões recentes. Isso permite mostrar prévias e recuperar tarefas. O app gerencia o cache e substitui ou exclui registros antigos. Você pode remover os dados locais com <strong>Apagar App</strong> no iOS. Os arquivos salvos no Fotos, os dados do iCloud e as assinaturas são gerenciados separadamente.</p>
+      <p>Mantemos informações de suporte pelo tempo necessário para atender à solicitação, resolver uma disputa relacionada ou cumprir uma obrigação legal. Para pedir a exclusão de dados que nos enviou, use o e-mail abaixo. Revogue o acesso ao Fotos em Ajustes e gerencie os dados mantidos pela Apple nos controles da sua Conta Apple. <a href="https://privacy.apple.com/" target="_blank" rel="noopener">Dados e Privacidade da Apple</a></p>
+      <h2>Seus direitos e contato</h2>
+      <p>Conforme a lei aplicável, você pode ter direito a acessar, corrigir, excluir ou receber uma cópia dos dados pessoais que mantemos, restringir ou contestar o uso e reclamar à autoridade de proteção de dados. Quando a legislação da União Europeia ou do Reino Unido se aplica, tratamos informações de suporte para prestar a assistência solicitada, conforme nosso interesse legítimo em resolver problemas do app ou para cumprir obrigações legais.</p>
+      <p>Para dúvidas ou solicitações sobre privacidade, escreva para <strong>lixy19068@gmail.com</strong>. Avisaremos sobre alterações relevantes quando a lei aplicável exigir.</p>
+    </article>
+
+    <footer>
+      <span>RollGleam · lingda-xia</span>
+      <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
+    </footer>
+  </div>
+  <script>
+    var supported = ["en", "zh-Hans", "ja", "de", "es", "fr", "pt-BR"];
+    function setLang(lang) {
+      if (supported.indexOf(lang) === -1) lang = "en";
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang;
+      supported.forEach(function(c) {
+        var el = document.getElementById("btn-" + c);
+        if (el) el.classList.toggle("active", c === lang);
+      });
+      try { localStorage.setItem("rollgleam_lang", lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem("rollgleam_lang"); } catch (e) {}
+      if (saved && supported.indexOf(saved) !== -1) { setLang(saved); return; }
+      var nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("zh")) setLang("zh-Hans");
+      else if (nav.startsWith("ja")) setLang("ja");
+      else if (nav.startsWith("de")) setLang("de");
+      else if (nav.startsWith("es")) setLang("es");
+      else if (nav.startsWith("fr")) setLang("fr");
+      else if (nav.startsWith("pt")) setLang("pt-BR");
+      else setLang("en");
+    })();
+  </script>
+</body>
+</html>
