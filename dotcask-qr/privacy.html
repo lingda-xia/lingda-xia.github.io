@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dotcask QR (墨码匣) · Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0c0a0b;
+      --surface: #171314;
+      --line: #322427;
+      --text: #f7f2ec;
+      --muted: #b5a6a9;
+      --accent: #d91e36;
+      --accent-bright: #ff4f64;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top center, rgba(217, 30, 54, 0.12), transparent 38%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    article {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 22px; word-break: break-all; }
+    h2 { font-size: 17px; font-weight: 650; margin: 22px 0 8px; color: var(--text); }
+    p, li { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    a { color: var(--accent-bright); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    html[data-active-lang="en"] article[data-lang="en"] { display: block; }
+    html[data-active-lang="zh-Hans"] article[data-lang="zh-Hans"] { display: block; }
+    html[data-active-lang="ja"] article[data-lang="ja"] { display: block; }
+    html[data-active-lang="de"] article[data-lang="de"] { display: block; }
+    html[data-active-lang="es"] article[data-lang="es"] { display: block; }
+    html[data-active-lang="fr"] article[data-lang="fr"] { display: block; }
+    html[data-active-lang="pt-BR"] article[data-lang="pt-BR"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="./">← Dotcask QR · 墨码匣 Support</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh-Hans" onclick="setLang('zh-Hans')">中文</button>
+        <button type="button" id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button type="button" id="btn-pt-BR" onclick="setLang('pt-BR')">PT</button>
+      </div>
+    </div>
+
+    <article data-lang="en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Operator: lingda-xia · Public URL: <a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>On-device processing</h2>
+      <p>Dotcask QR reads camera frames or images you choose with the system photo picker. It detects QR codes and barcodes and generates images from the information you enter. Scanning and encoding happen on your device. Dotcask QR requires no account and sends no scan content, image or record to the operator. The app uses no advertising tracking or analytics SDK.</p>
+      <h2>Local records and retention</h2>
+      <p>Scan and creation history, favorites, scan settings and your personal contact card are stored in the app’s sandbox on your device. Saved codes may contain contact information, calendar information or Wi-Fi credentials. The workspace file is excluded from device backups, and previews are generated in memory as needed. You can delete records in History, undo the most recent deletion and remove favorites. Turning off scan history stops saving future scans automatically. You can update or delete your contact card under My QR. Deleting the app removes its local records and settings.</p>
+      <h2>System permissions</h2>
+      <p>Dotcask QR requests camera access when you choose to start the camera. The system photo picker provides only the image you select. Saving an image requests permission to add photos. iOS may request access to Contacts when you choose to add a contact. Dotcask QR passes the selected contact to the system editor. On iOS 15–16, adding a calendar event may request calendar access. You can manage permissions in iOS Settings. Entries you save in Photos, Contacts or Calendar are managed by those apps.</p>
+      <h2>External actions you initiate</h2>
+      <p>Dotcask QR passes content to the system when you share, paste or copy. If enabled, automatic copy saves applicable scan results to the clipboard. Wi-Fi passwords require an explicit copy action. When you confirm a link, product search or map action, iOS opens the corresponding service. Product search passes the displayed barcode digits to Google. Those services handle the data you send under their own privacy policies. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></p>
+      <h2>Contact</h2>
+      <p>For privacy questions or requests concerning your personal information, email <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. Feedback in Settings opens your mail app and fills in the recipient. If you send a message, your email provider handles your address, message and any attachments and delivers them to that address.</p>
+    </article>
+    <article data-lang="zh-Hans">
+      <h1>隐私政策</h1>
+      <div class="meta">运营主体：lingda-xia · 正式网址：<a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>设备上的处理</h2>
+      <p>墨码匣在设备上读取相机画面或你通过系统选图器选中的图片，识别二维码和条码，并根据你输入的内容生成码图。扫描和编码由应用在本机完成。墨码匣不要求注册账号，也不向运营方上传扫码内容、图片或记录。应用未接入广告跟踪或分析 SDK。</p>
+      <h2>本地记录与保留</h2>
+      <p>扫描历史、创建记录、收藏、扫码偏好和个人名片保存在本机应用沙盒。保存的码可能含有电话号码、联系信息、日历内容或 Wi‑Fi 密码。应用数据文件从设备备份排除，生成的预览按需在内存中生成。你可以在历史里删除记录并撤销最近一次删除，也可取消收藏。关闭扫描历史会停止自动保存后续扫描。你可以在「我的二维码」中更新或删除个人名片。删除应用会移除其本地记录和设置。</p>
+      <h2>系统权限</h2>
+      <p>点按开启相机时请求相机权限。相册由系统选图器提供你选择的图片，点按保存到相册时请求添加照片权限。点按添加联系人时，iOS 可请求通讯录访问。应用只把当前所选内容交给系统编辑器。在 iOS 15–16，添加日历事件时系统可能请求日历访问。你可以在 iOS 设置中管理权限。由你保存到照片、通讯录或日历的数据由相应系统应用管理。</p>
+      <h2>你发起的外部操作</h2>
+      <p>点按分享、粘贴或复制时，墨码匣将相关内容交给系统。开启自动复制后，符合条件的扫描结果会写入剪贴板，Wi‑Fi 密码由你手动复制。确认打开链接、查询商品或在地图中查看坐标后，iOS 会打开相应服务。商品搜索会把显示的条码数字交给 Google。外部服务按各自的隐私政策处理你交给它们的数据。<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a></p>
+      <h2>联系方式</h2>
+      <p>如有隐私问题或希望提出与个人信息有关的请求，请发送邮件至 <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>。设置中的「反馈」会打开邮件应用并填入收件人。你发送邮件时，发件地址、正文和你添加的附件由邮件服务处理并送达该邮箱。</p>
+    </article>
+    <article data-lang="ja">
+      <h1>プライバシーポリシー</h1>
+      <div class="meta">運営者：lingda-xia · 公開URL：<a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>端末上での処理</h2>
+      <p>Dotcask QRは、カメラの映像やシステムの写真選択画面で選んだ画像からQRコードとバーコードを読み取り、入力した内容をもとにコード画像を生成します。読み取りと生成は端末上で処理されます。アカウント登録は不要です。読み取った内容、画像、履歴を運営者に送信する機能や、広告追跡・分析用SDKはありません。</p>
+      <h2>保存するデータ</h2>
+      <p>読み取り履歴、作成履歴、お気に入り、設定、連絡先カードは端末内のアプリ専用領域に保存されます。コードに連絡先、予定、Wi-Fiの認証情報が含まれる場合があります。データファイルは端末バックアップの対象外です。プレビューは必要なときにメモリ上で生成します。履歴を削除したり、直前の削除を取り消したり、お気に入りを解除したりできます。履歴の保存を停止すると、その後の読み取り結果は自動保存されません。連絡先カードは「マイQR」で更新または削除できます。アプリを削除すると、Dotcask QRのローカルデータも削除されます。</p>
+      <h2>システムのアクセス許可</h2>
+      <p>カメラを起動するとカメラへのアクセスを求めます。画像選択では、選んだ画像のみシステムから取得します。画像を保存するときは写真の追加許可を求めます。連絡先を追加するときは、選んだ連絡先をシステムの編集画面に渡し、iOSがアクセス許可を求める場合があります。iOS 15–16では予定の追加時にカレンダーへのアクセス許可を求める場合があります。許可はiOSの設定で変更できます。写真、連絡先、カレンダーに保存した項目は、それぞれのシステムアプリで管理されます。</p>
+      <h2>利用者が実行する外部操作</h2>
+      <p>共有、貼り付け、コピーを実行すると、Dotcask QRは内容をシステムに渡します。自動コピーを有効にすると対応する結果をクリップボードにコピーします。Wi-Fiパスワードは明示的な操作でコピーします。リンク、商品検索、地図を開く操作を確認すると、iOSが対応するサービスを開きます。商品検索では表示したバーコードの数字をGoogleに渡します。送信されたデータは各サービスのポリシーに従って処理されます。<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleのプライバシーポリシー</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleのプライバシーポリシー</a></p>
+      <h2>お問い合わせ</h2>
+      <p>プライバシーに関するご質問や、個人情報に関するご請求は、<a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a> にご連絡ください。設定の「フィードバック」を選ぶと、宛先を入力した状態でメールアプリが開きます。メールを送信すると、メールサービスが送信元アドレス、本文、添付ファイルを処理し、この宛先に届けます。</p>
+    </article>
+    <article data-lang="de">
+      <h1>Datenschutzerklärung</h1>
+      <div class="meta">Betreiber: lingda-xia · Öffentliche URL: <a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>Verarbeitung auf dem Gerät</h2>
+      <p>Dotcask QR wertet Kamerabilder oder ein im System-Fotowähler ausgewähltes Bild aus. Die App erkennt QR-Codes und Barcodes und erstellt Codebilder aus deinen Eingaben. Scannen und Codieren erfolgen auf deinem Gerät. Dotcask QR benötigt kein Konto und übermittelt dem Betreiber keine Scan-Inhalte, Bilder oder Einträge. Die App verwendet kein Werbetracking und kein Analyse-SDK.</p>
+      <h2>Lokale Daten und Aufbewahrung</h2>
+      <p>Scan- und Erstellungsverlauf, Favoriten, Einstellungen und deine Kontaktkarte liegen im App-Sandboxbereich auf dem Gerät. Gespeicherte Codes können Kontaktdaten, Kalenderdaten oder WLAN-Zugangsdaten enthalten. Die Datendatei ist von Gerätesicherungen ausgenommen. Vorschauen werden bei Bedarf im Speicher erzeugt. Im Verlauf kannst du Einträge löschen und den letzten Löschvorgang rückgängig machen. Du kannst Favoriten entfernen. Das Abschalten des Scanverlaufs wirkt auf künftige Scans. Unter „Mein QR“ kannst du deine Kontaktkarte aktualisieren oder löschen. Mit der App werden ihre lokalen Daten gelöscht.</p>
+      <h2>Systemberechtigungen</h2>
+      <p>Dotcask QR fordert den Kamerazugriff beim Start der Kamera an. Der System-Fotowähler liefert das gewählte Bild. Zum Speichern wird die Berechtigung zum Hinzufügen von Fotos abgefragt. Beim Hinzufügen eines Kontakts kann iOS den Zugriff auf Kontakte anfragen. Dotcask QR übergibt den gewählten Kontakt an den Systemeditor. Unter iOS 15–16 kann beim Hinzufügen eines Ereignisses die Kalenderberechtigung erforderlich sein. Berechtigungen lassen sich in den iOS-Einstellungen verwalten. Gespeicherte Fotos, Kontakte und Ereignisse verwalten die jeweiligen System-Apps.</p>
+      <h2>Von dir ausgelöste externe Aktionen</h2>
+      <p>Beim Teilen, Einfügen oder Kopieren übergibt Dotcask QR Inhalte an das System. Ist das automatische Kopieren aktiv, gelangen geeignete Scanergebnisse in die Zwischenablage. WLAN-Passwörter kopierst du ausdrücklich. Wenn du das Öffnen eines Links, einer Produktsuche oder einer Karte bestätigst, öffnet iOS den jeweiligen Dienst. Bei der Produktsuche werden die angezeigten Ziffern an Google übergeben. Für diese Daten gelten die Datenschutzregeln des gewählten Dienstes. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google-Datenschutzerklärung</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple-Datenschutzrichtlinie</a></p>
+      <h2>Kontakt</h2>
+      <p>Bei Fragen zum Datenschutz oder Anfragen zu deinen personenbezogenen Daten schreibe an <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. Der Eintrag „Feedback“ in den Einstellungen öffnet deine E-Mail-App und trägt die Empfängeradresse ein. Wenn du eine E-Mail sendest, verarbeitet dein E-Mail-Anbieter deine Absenderadresse, die Nachricht und etwaige Anhänge und leitet sie an diese Adresse weiter.</p>
+    </article>
+    <article data-lang="es">
+      <h1>Política de privacidad</h1>
+      <div class="meta">Operador: lingda-xia · URL pública: <a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>Procesamiento en el dispositivo</h2>
+      <p>Dotcask QR reconoce códigos QR y códigos de barras en imágenes de la cámara o en una imagen elegida con el selector del sistema. También genera imágenes a partir del contenido que introduces. El escaneo y la generación se realizan en el dispositivo. Dotcask QR no exige una cuenta ni envía al operador contenido escaneado, imágenes o registros. La app no incorpora SDK de publicidad de seguimiento ni de analítica.</p>
+      <h2>Datos locales y conservación</h2>
+      <p>El historial de escaneos y creaciones, los favoritos, los ajustes y la tarjeta de contacto se guardan en el espacio privado de la app. Los códigos guardados pueden incluir datos de contacto, eventos o credenciales Wi-Fi. El archivo de trabajo queda excluido de la copia de seguridad del dispositivo. Las vistas previas se generan en memoria. Puedes borrar registros desde Historial, deshacer el último borrado y quitar favoritos. Desactivar el historial deja de guardar automáticamente los futuros escaneos. Puedes actualizar o eliminar tu tarjeta de contacto en Mi QR. Al eliminar la app se borran sus datos locales.</p>
+      <h2>Permisos del sistema</h2>
+      <p>Dotcask QR solicita acceso a la cámara al abrirla. El selector del sistema solo entrega la imagen elegida y guardar en Fotos requiere permiso para añadir fotos. Al añadir un contacto, iOS puede pedir acceso a Contactos y Dotcask QR entrega el contacto elegido al editor del sistema. En iOS 15–16, añadir un evento puede requerir acceso a Calendario. Puedes gestionar los permisos en Ajustes de iOS. Fotos, Contactos y Calendario gestionan los elementos que guardas en ellos.</p>
+      <h2>Acciones externas que confirmas</h2>
+      <p>Dotcask QR entrega el contenido al sistema al compartir, pegar o copiar. Si activas la copia automática, los resultados correspondientes se copian al portapapeles. Las contraseñas Wi-Fi se copian por separado mediante una acción explícita. Al confirmar un enlace, una búsqueda de productos o una acción de mapas, iOS abre el servicio correspondiente. La búsqueda pasa a Google los dígitos que aparecen en pantalla. El servicio elegido aplica su propia política de privacidad. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Google</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política de Apple</a></p>
+      <h2>Contacto</h2>
+      <p>Para consultas sobre privacidad o solicitudes relacionadas con tus datos personales, escribe a <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. La opción «Enviar comentarios» de Ajustes abre tu aplicación de correo e introduce la dirección del destinatario. Si envías un mensaje, tu proveedor de correo procesa tu dirección, el mensaje y los archivos adjuntos que añadas y los entrega a esa dirección.</p>
+    </article>
+    <article data-lang="fr">
+      <h1>Politique de confidentialité</h1>
+      <div class="meta">Exploitant : lingda-xia · URL publique : <a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>Traitement sur l’appareil</h2>
+      <p>Dotcask QR lit les images de l’appareil photo ou une image choisie dans le sélecteur du système pour reconnaître des codes QR et des codes-barres. L’app génère aussi des images à partir des données saisies. L’analyse et la génération se font sur l’appareil. Dotcask QR ne demande pas de compte et ne transmet à l’exploitant aucun scan, image ou enregistrement. Dotcask QR n’intègre aucun SDK de suivi publicitaire ni d’analyse.</p>
+      <h2>Conservation locale</h2>
+      <p>L’historique, les favoris, les réglages et votre fiche de contact résident dans l’espace privé de l’app. Un code enregistré peut contenir des coordonnées, des événements ou des identifiants Wi-Fi. Le fichier de données est exclu des sauvegardes de l’appareil. Les aperçus sont générés en mémoire. Vous pouvez supprimer un élément dans l’historique, annuler la dernière suppression ou retirer un favori. La désactivation de l’historique met fin à l’enregistrement automatique des prochains scans. Vous pouvez modifier ou supprimer votre fiche de contact dans Mon QR. Celle-ci supprime les données locales de Dotcask QR.</p>
+      <h2>Autorisations du système</h2>
+      <p>Dotcask QR demande l’accès à l’appareil photo lorsque vous l’activez. Le sélecteur fournit seulement l’image que vous choisissez. Enregistrer dans Photos demande l’autorisation d’ajouter des photos. iOS peut demander l’accès aux contacts quand vous ajoutez un contact. Dotcask QR présente uniquement le contact choisi dans l’éditeur système. Sur iOS 15–16, l’ajout d’un événement peut demander l’accès au calendrier. Vous pouvez gérer les autorisations dans Réglages. Photos, Contacts et Calendrier gèrent les éléments que vous y enregistrez.</p>
+      <h2>Actions externes à votre initiative</h2>
+      <p>Dotcask QR confie le contenu au système lorsque vous partagez, collez ou copiez. La copie automatique, si activée, place les résultats concernés dans le presse-papiers. Copier un mot de passe Wi-Fi exige une action explicite. Après confirmation d’un lien, d’une recherche de produit ou d’une carte, iOS ouvre le service correspondant. Une recherche de produit transmet à Google les chiffres affichés. Le service applique sa politique de confidentialité aux données que vous lui transmettez. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de Google</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Politique d’Apple</a></p>
+      <h2>Contact</h2>
+      <p>Pour toute question de confidentialité ou demande concernant vos données personnelles, écrivez à <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. L’option « Envoyer des commentaires » dans Réglages ouvre votre app de messagerie et renseigne le destinataire. Si vous envoyez un message, votre fournisseur de messagerie traite votre adresse, le message et les éventuelles pièces jointes et les transmet à cette adresse.</p>
+    </article>
+    <article data-lang="pt-BR">
+      <h1>Política de privacidade</h1>
+      <div class="meta">Operador: lingda-xia · URL pública: <a href="https://lingda-xia.github.io/dotcask-qr/privacy.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/privacy.html</a></div>
+      <h2>Processamento no dispositivo</h2>
+      <p>O Dotcask QR lê imagens da câmera ou uma imagem selecionada no seletor do sistema para identificar códigos QR e códigos de barras. Também gera imagens a partir das informações que você digita. A leitura e a geração são feitas no dispositivo. O Dotcask QR não exige cadastro e não envia conteúdo escaneado, imagens ou registros à entidade responsável. O app não contém SDK de rastreamento publicitário ou de análise.</p>
+      <h2>Dados locais e retenção</h2>
+      <p>O histórico de leitura e criação, os favoritos, os ajustes e seu cartão de contato ficam na área privada do app. Os códigos salvos podem incluir contatos, eventos de calendário ou credenciais de Wi-Fi. O arquivo de trabalho fica fora dos backups do dispositivo. As prévias são geradas na memória conforme necessário. Você pode excluir registros, desfazer a última exclusão e remover favoritos. Desativar o histórico interrompe o salvamento automático de novas leituras. Você pode atualizar ou excluir seu cartão de contato em Meu QR. Excluir o app remove seus dados locais.</p>
+      <h2>Permissões do sistema</h2>
+      <p>O Dotcask QR solicita acesso à câmera quando você a inicia. O seletor do sistema fornece apenas a imagem escolhida. Salvar no Fotos exige permissão para adicionar fotos. O iOS pode solicitar acesso aos Contatos ao adicionar um contato. O Dotcask QR passa o contato selecionado ao editor do sistema. No iOS 15–16, a adição de um evento pode solicitar acesso ao Calendário. Você pode gerenciar essas permissões nos Ajustes do iOS. Fotos, Contatos e Calendário gerenciam os itens que você salva neles.</p>
+      <h2>Ações externas iniciadas por você</h2>
+      <p>O Dotcask QR entrega o conteúdo ao sistema quando você compartilha, cola ou copia. A cópia automática, quando ativada, envia resultados compatíveis à área de transferência. As senhas Wi-Fi exigem uma ação explícita de cópia. Ao confirmar um link, uma pesquisa de produto ou uma ação de mapa, o iOS abre o serviço correspondente. A busca de produtos envia ao Google os dígitos exibidos. Cada serviço trata os dados recebidos de acordo com sua política de privacidade. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política do Google</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política da Apple</a></p>
+      <h2>Contato</h2>
+      <p>Para dúvidas sobre privacidade ou solicitações relacionadas aos seus dados pessoais, escreva para <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. A opção “Enviar feedback” em Ajustes abre seu app de e-mail e preenche o destinatário. Caso você envie uma mensagem, seu provedor de e-mail processa seu endereço, a mensagem e os anexos que você incluir e os entrega a esse endereço.</p>
+    </article>
+
+    <footer>
+      <span>Dotcask QR · 墨码匣</span>
+      <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    var supported = ["en", "zh-Hans", "ja", "de", "es", "fr", "pt-BR"];
+    function setLang(lang) {
+      if (supported.indexOf(lang) === -1) lang = "en";
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang;
+      supported.forEach(function(c) {
+        var el = document.getElementById("btn-" + c);
+        if (el) el.classList.toggle("active", c === lang);
+      });
+      try { localStorage.setItem("dotcask_lang", lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem("dotcask_lang"); } catch (e) {}
+      if (saved && supported.indexOf(saved) !== -1) { setLang(saved); return; }
+      var nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("zh")) setLang("zh-Hans");
+      else if (nav.startsWith("ja")) setLang("ja");
+      else if (nav.startsWith("de")) setLang("de");
+      else if (nav.startsWith("es")) setLang("es");
+      else if (nav.startsWith("fr")) setLang("fr");
+      else if (nav.startsWith("pt")) setLang("pt-BR");
+      else setLang("en");
+    })();
+  </script>
+</body>
+</html>

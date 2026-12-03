@@ -13,6 +13,11 @@ Each app lives in its own isolated subdirectory:
 │   ├── icon.png
 │   ├── index.html          # Support URL: https://lingda-xia.github.io/dialix/
 │   └── privacy.html        # Privacy Policy URL: https://lingda-xia.github.io/dialix/privacy.html
+├── dotcask-qr/             # Dotcask QR (墨码匣) — QR & Barcode Tool
+│   ├── icon.png
+│   ├── index.html          # Support URL: https://lingda-xia.github.io/dotcask-qr/
+│   ├── privacy.html        # Privacy Policy URL: https://lingda-xia.github.io/dotcask-qr/privacy.html
+│   └── terms.html          # Terms of Use URL: https://lingda-xia.github.io/dotcask-qr/terms.html
 └── <future-app>/           # Add future apps as separate folders
     ├── index.html
     └── privacy.html

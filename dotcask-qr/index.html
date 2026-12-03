@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dotcask QR (墨码匣) · Support</title>
+  <style>
+    :root {
+      --bg: #0c0a0b;
+      --surface: #171314;
+      --line: #322427;
+      --text: #f7f2ec;
+      --muted: #b5a6a9;
+      --accent: #d91e36;
+      --accent-bright: #ff4f64;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top right, rgba(217, 30, 54, 0.14), transparent 42%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      gap: 12px;
+    }
+    .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .back-link:hover { color: var(--text); }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--text); color: var(--bg); }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      margin-bottom: 24px;
+    }
+    .hero img {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
+    }
+    .hero h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .hero p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 { font-size: 17px; margin-bottom: 12px; color: var(--text); }
+    .faq-item + .faq-item {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .faq-item h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .faq-item p { font-size: 14px; color: var(--muted); }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff7f5;
+    }
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--text); text-decoration: none; }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] a[data-lang="en"], html[data-active-lang="en"] span[data-lang="en"] { display: inline-block; }
+    html[data-active-lang="zh"] a[data-lang="zh"], html[data-active-lang="zh"] span[data-lang="zh"] { display: inline-block; }
+    @media (max-width: 520px) {
+      .hero { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-link" href="../" data-lang="en">← All Apps</a>
+      <a class="back-link" href="../" data-lang="zh">← 返回全部应用</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <img src="./icon.png" alt="Dotcask QR App Icon" />
+      <div>
+        <h1 data-lang="en">Dotcask QR Support</h1>
+        <h1 data-lang="zh">墨码匣 (Dotcask QR) 技术支持</h1>
+        <p data-lang="en">Fast, Private, On-Device QR &amp; Barcode Scanner, Generator &amp; Contact Card</p>
+        <p data-lang="zh">纯粹、私密、纯本机运行的二维码与条码扫描、生成与个人名片工具</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-lang="en">Contact Us</h2>
+      <h2 data-lang="zh">联系我们</h2>
+      <p style="font-size:14px;color:var(--muted);" data-lang="en">
+        Need help with scanning, code generation, or your subscription? Email us directly and we will respond as soon as possible.
+      </p>
+      <p style="font-size:14px;color:var(--muted);" data-lang="zh">
+        如果您在扫码识别、二维码生成、导出保存或订阅方面遇到任何问题，欢迎随时通过邮件联系我们。
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:lixy19068@gmail.com?subject=Dotcask%20QR%20Support" data-lang="en">Email: lixy19068@gmail.com</a>
+        <a class="btn" href="mailto:lixy19068@gmail.com?subject=%E5%A2%A8%E7%A0%81%E5%8C%A3%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81" data-lang="zh">发送邮件：lixy19068@gmail.com</a>
+        <a class="btn secondary" href="./privacy.html" data-lang="en">Privacy Policy</a>
+        <a class="btn secondary" href="./privacy.html" data-lang="zh">隐私政策</a>
+        <a class="btn secondary" href="./terms.html" data-lang="en">Terms of Use</a>
+        <a class="btn secondary" href="./terms.html" data-lang="zh">使用条款</a>
+      </div>
+    </div>
+
+    <div class="card" data-lang="en">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>1. Does Dotcask QR upload my scanned codes or personal contact card?</h3>
+        <p>No. All scanning, barcode detection, QR generation, history, favorites, and your personal contact card are processed and stored 100% locally in the app sandbox on your device. No account is required, and no analytics or ad tracking SDKs are included.</p>
+      </div>
+      <div class="faq-item">
+        <h3>2. How do I manage or delete my scan history and personal QR card?</h3>
+        <p>You can delete individual records in the History tab (with undo support for the latest deletion), disable automatic scan history saving in Settings, or update and clear your personal contact card anytime under My QR.</p>
+      </div>
+      <div class="faq-item">
+        <h3>3. Why does Dotcask QR ask for Camera, Photos, Contacts, or Calendar access?</h3>
+        <p>Every permission is requested only when you use its feature: Camera for live scanning, Photos (Add Only) when exporting a code image, Contacts when you choose to save a scanned contact, and Calendar (on iOS 15–16) when saving a scanned event.</p>
+      </div>
+      <div class="faq-item">
+        <h3>4. How do I restore or cancel Dotcask QR Pro?</h3>
+        <p>Tap "Restore Purchases" on the membership screen using the same Apple Account. You can manage or cancel auto-renewable subscriptions anytime in iPhone Settings → Apple Account → Subscriptions.</p>
+      </div>
+    </div>
+
+    <div class="card" data-lang="zh">
+      <h2>常见问题（FAQ）</h2>
+      <div class="faq-item">
+        <h3>1. 墨码匣会上传我的扫码记录或个人名片吗？</h3>
+        <p>不会。所有扫码识别、码图生成、历史记录、收藏和个人名片均 100% 在您的设备本地处理并存储于应用沙盒内（且已排除设备云备份）。无需注册账号，未集成任何广告追踪或第三方统计 SDK。</p>
+      </div>
+      <div class="faq-item">
+        <h3>2. 如何管理或删除历史记录与个人二维码？</h3>
+        <p>您可以在「历史」页面随时删除单条记录（支持撤销最近一次删除），在设置中关闭自动保存扫描历史，或在「我的二维码」页面随时修改与清空个人名片。</p>
+      </div>
+      <div class="faq-item">
+        <h3>3. 为什么会请求相机、相册、通讯录或日历权限？</h3>
+        <p>所有权限仅在您主动使用对应功能时申请：开启扫码时请求相机权限，导出码图时请求添加照片权限，保存识别到的联系人时请求通讯录权限，在 iOS 15–16 添加日历事件时请求日历权限。</p>
+      </div>
+      <div class="faq-item">
+        <h3>4. 如何恢复购买或管理 墨码匣 Pro 订阅？</h3>
+        <p>请使用原 Apple 账户在会员页点击「恢复购买」即可同步权益。如需管理或取消自动续费订阅，请前往 iPhone「设置 → Apple 账户 → 订阅」。</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>Dotcask QR · 墨码匣</span>
+      <span>
+        <a href="./privacy.html" data-lang="en">Privacy Policy</a>
+        <a href="./privacy.html" data-lang="zh">隐私政策</a>
+        &nbsp;·&nbsp;
+        <a href="./terms.html" data-lang="en">Terms of Use</a>
+        <a href="./terms.html" data-lang="zh">使用条款</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute('data-active-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      try { localStorage.setItem('site_lang', lang); } catch (e) {}
+    }
+    (function init() {
+      var saved = null;
+      try { saved = localStorage.getItem('site_lang'); } catch (e) {}
+      var browserZh = (navigator.language || '').toLowerCase().startsWith('zh');
+      setLang(saved || (browserZh ? 'zh' : 'en'));
+    })();
+  </script>
+</body>
+</html>
