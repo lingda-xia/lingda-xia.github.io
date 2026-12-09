@@ -38,7 +38,7 @@
       flex-wrap: wrap;
       background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 999px;
+      border-radius: 16px;
       padding: 3px;
       gap: 2px;
     }
@@ -83,6 +83,11 @@
     html[data-active-lang="es"] article[data-lang="es"] { display: block; }
     html[data-active-lang="fr"] article[data-lang="fr"] { display: block; }
     html[data-active-lang="pt-BR"] article[data-lang="pt-BR"] { display: block; }
+    html[data-active-lang="zh-Hant"] article[data-lang="zh-Hant"] { display: block; }
+    html[data-active-lang="ko"] article[data-lang="ko"] { display: block; }
+    html[data-active-lang="it"] article[data-lang="it"] { display: block; }
+    html[data-active-lang="th"] article[data-lang="th"] { display: block; }
+    html[data-active-lang="id"] article[data-lang="id"] { display: block; }
   </style>
 </head>
 <body>
@@ -91,7 +96,12 @@
       <a class="back-link" href="./">← Dotcask QR · 墨码匣 Support</a>
       <div class="lang-toggle" role="group" aria-label="Language switcher">
         <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
-        <button type="button" id="btn-zh-Hans" onclick="setLang('zh-Hans')">中文</button>
+        <button type="button" id="btn-zh-Hans" onclick="setLang('zh-Hans')">简体中文</button>
+        <button type="button" id="btn-zh-Hant" lang="zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button type="button" id="btn-ko" lang="ko" onclick="setLang('ko')">한국어</button>
+        <button type="button" id="btn-it" lang="it" onclick="setLang('it')">Italiano</button>
+        <button type="button" id="btn-th" lang="th" onclick="setLang('th')">ไทย</button>
+        <button type="button" id="btn-id" lang="id" onclick="setLang('id')">Indonesia</button>
         <button type="button" id="btn-ja" onclick="setLang('ja')">日本語</button>
         <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
         <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
@@ -192,6 +202,67 @@
       <p style="margin-top:16px;">Subscriptions purchased through the Apple App Store are also governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple’s Standard EULA</a>.</p>
     </article>
 
+    <article data-lang="zh-Hant" lang="zh-Hant">
+      <h1>使用條款</h1>
+      <div class="meta">營運者: lingda-xia · 公開網址: <a href="https://lingda-xia.github.io/dotcask-qr/terms.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/terms.html</a></div>
+      <h2>適用範圍</h2>
+      <p>墨碼匣可讓你掃描、產生、儲存及分享 QR Code 和條碼，並管理本機記錄與個人聯絡人名片。使用相機或從照片掃描、產生條碼，以及儲存個人名片，皆須有有效的墨碼匣 Pro 訂閱。請只掃描、儲存或分享你有權處理的內容。分享聯絡資訊或 Wi-Fi 憑證前，請確認收件者。</p>
+      <h2>掃描結果與外部操作</h2>
+      <p>結果取決於條碼格式、影像品質及來源內容。在開啟連結、搜尋、撥號或透過系統編輯器儲存之前，請確認顯示的目的地或內容。商品查詢結果由外部網站提供。商品名稱、價格與供貨情形以該服務顯示的資訊為準。</p>
+      <h2>本機資料</h2>
+      <p>歷史記錄、收藏和個人名片儲存在你的裝置上。你可以在 App 中移除記錄，並將條碼圖片匯出至「照片」，供日後使用。刪除 App 時會一併移除其本機資料。匯出或分享後，接收副本的 App 會自行管理該副本。</p>
+      <h2>聯絡方式與消費者權利</h2>
+      <p>如需支援或提供意見回饋，請寄信至 <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>。消費者的法定權利依當地法律適用。</p>
+    </article>
+    <article data-lang="ko" lang="ko">
+      <h1>이용 약관</h1>
+      <div class="meta">운영자: lingda-xia · 공개 URL: <a href="https://lingda-xia.github.io/dotcask-qr/terms.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/terms.html</a></div>
+      <h2>적용 범위</h2>
+      <p>Dotcask QR을 사용하면 QR 코드와 바코드를 스캔하고 생성하고 저장하고 공유할 수 있으며, 로컬 기록과 개인 연락처 카드를 관리할 수 있습니다. 카메라 또는 사진으로 스캔하거나, 코드를 생성하거나, 개인 연락처 카드를 저장하려면 활성 Dotcask QR Pro 구독이 필요합니다. 처리할 권한이 있는 콘텐츠만 스캔, 저장 또는 공유해 주세요. 연락처 정보나 Wi-Fi 인증 정보를 공유하기 전에 받는 사람을 확인하세요.</p>
+      <h2>스캔 결과 및 외부 작업</h2>
+      <p>결과는 형식, 이미지 품질, 원본 내용에 따라 달라집니다. 링크를 열거나 검색하거나 전화를 걸거나 시스템 편집기로 내용을 저장하기 전에 표시된 대상 또는 내용을 확인해 주세요. 상품 검색 결과는 외부 웹사이트에서 제공합니다. 상품명, 가격 및 판매 여부는 해당 서비스의 안내를 따릅니다.</p>
+      <h2>로컬 데이터</h2>
+      <p>기록, 즐겨찾기와 개인 연락처 카드는 기기에 저장됩니다. 앱에서 기록을 삭제할 수 있으며, 나중에 사용하기 위해 코드 이미지를 사진 앱으로 내보낼 수 있습니다. 앱을 삭제하면 로컬 데이터가 제거됩니다. 내보내거나 공유한 사본은 해당 사본을 받은 앱에서 관리합니다.</p>
+      <h2>문의 및 소비자 권리</h2>
+      <p>지원이나 의견 전달이 필요한 경우 <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>로 이메일을 보내 주세요. 소비자의 법적 권리는 현지 법률에 따라 적용됩니다.</p>
+    </article>
+    <article data-lang="it" lang="it">
+      <h1>Condizioni d’uso</h1>
+      <div class="meta">Gestore: lingda-xia · URL pubblico: <a href="https://lingda-xia.github.io/dotcask-qr/terms.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/terms.html</a></div>
+      <h2>Ambito</h2>
+      <p>Dotcask QR consente di scansionare, generare, salvare e condividere codici QR e codici a barre, oltre a gestire dati locali e una scheda di contatto personale. La scansione con la fotocamera o da foto, la generazione di codici e il salvataggio della scheda personale richiedono un abbonamento Dotcask QR Pro attivo. Scansiona, salva o condividi solo contenuti che hai il diritto di gestire. Verifica il destinatario prima di condividere recapiti o credenziali Wi-Fi.</p>
+      <h2>Risultati di scansione e azioni esterne</h2>
+      <p>I risultati dipendono dal formato, dalla qualità dell’immagine e dal contenuto di origine. Controlla la destinazione o il contenuto mostrato prima di aprire un link, fare una ricerca, chiamare o salvare tramite un editor di sistema. I risultati sui prodotti provengono da siti esterni. Nomi dei prodotti, prezzi e disponibilità sono quelli indicati da tali servizi.</p>
+      <h2>Dati locali</h2>
+      <p>Cronologia, preferiti e scheda di contatto sono memorizzati sul dispositivo. Puoi rimuovere i dati nell’app ed esportare le immagini dei codici in Foto per usarle in seguito. Eliminando l’app, rimuovi anche i suoi dati locali. Le app a cui esporti o con cui condividi gestiscono le copie ricevute.</p>
+      <h2>Contatti e diritti dei consumatori</h2>
+      <p>Per assistenza o commenti, scrivi a <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. Si applicano i diritti dei consumatori previsti dalla legge locale.</p>
+    </article>
+    <article data-lang="th" lang="th">
+      <h1>ข้อกำหนดการใช้งาน</h1>
+      <div class="meta">ผู้ดำเนินการ: lingda-xia · URL สาธารณะ: <a href="https://lingda-xia.github.io/dotcask-qr/terms.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/terms.html</a></div>
+      <h2>ขอบเขต</h2>
+      <p>Dotcask QR ให้คุณสแกน สร้าง บันทึก และแชร์คิวอาร์โค้ดและบาร์โค้ด รวมทั้งจัดการบันทึกในเครื่องและบัตรผู้ติดต่อส่วนตัว การสแกนจากกล้องหรือรูปภาพ การสร้างโค้ด และการบันทึกบัตรผู้ติดต่อส่วนตัวต้องใช้การสมัครสมาชิก Dotcask QR Pro ที่ยังมีผล โปรดสแกน บันทึก หรือแชร์เฉพาะเนื้อหาที่คุณมีสิทธิ์จัดการ และตรวจสอบผู้รับก่อนแชร์ข้อมูลติดต่อหรือข้อมูลรับรอง Wi-Fi</p>
+      <h2>ผลการสแกนและการดำเนินการภายนอก</h2>
+      <p>ผลลัพธ์ขึ้นอยู่กับรูปแบบ คุณภาพของรูปภาพ และเนื้อหาต้นฉบับ โปรดตรวจสอบปลายทางหรือเนื้อหาที่แสดงก่อนเปิดลิงก์ ค้นหา โทร หรือบันทึกผ่านหน้าต่างแก้ไขของระบบ ผลการค้นหาสินค้ามาจากเว็บไซต์ภายนอก ชื่อสินค้า ราคา และความพร้อมจำหน่ายเป็นไปตามข้อมูลที่บริการเหล่านั้นแสดง</p>
+      <h2>ข้อมูลในเครื่อง</h2>
+      <p>ประวัติ รายการโปรด และบัตรผู้ติดต่อเก็บไว้บนอุปกรณ์ของคุณ คุณลบบันทึกในแอปและส่งออกรูปโค้ดไปยังแอปรูปภาพเพื่อใช้ภายหลังได้ การลบแอปจะลบข้อมูลในเครื่องของแอปด้วย แอปที่ได้รับข้อมูลจากการส่งออกหรือการแชร์จะจัดการสำเนาที่ได้รับ</p>
+      <h2>การติดต่อและสิทธิผู้บริโภค</h2>
+      <p>หากต้องการความช่วยเหลือหรือส่งความคิดเห็น โปรดอีเมลไปที่ <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a> สิทธิผู้บริโภคตามกฎหมายมีผลตามที่กฎหมายท้องถิ่นกำหนด</p>
+    </article>
+    <article data-lang="id" lang="id">
+      <h1>Ketentuan Penggunaan</h1>
+      <div class="meta">Pengelola: lingda-xia · URL publik: <a href="https://lingda-xia.github.io/dotcask-qr/terms.html" target="_blank" rel="noopener">https://lingda-xia.github.io/dotcask-qr/terms.html</a></div>
+      <h2>Cakupan</h2>
+      <p>Dotcask QR memungkinkan Anda memindai, membuat, menyimpan, dan membagikan kode QR serta kode batang, juga mengelola catatan lokal dan kartu kontak pribadi. Memindai dengan kamera atau dari foto, membuat kode, dan menyimpan kartu kontak pribadi memerlukan langganan Dotcask QR Pro yang aktif. Pindai, simpan, atau bagikan hanya konten yang boleh Anda tangani. Periksa penerima sebelum membagikan informasi kontak atau kredensial Wi-Fi.</p>
+      <h2>Hasil pemindaian dan tindakan eksternal</h2>
+      <p>Hasil bergantung pada format, kualitas gambar, dan isi sumber. Periksa tujuan atau konten yang ditampilkan sebelum membuka tautan, mencari, menelepon, atau menyimpan melalui editor sistem. Hasil pencarian produk disediakan oleh situs eksternal. Nama, harga, dan ketersediaan produk mengikuti informasi yang ditampilkan oleh layanan tersebut.</p>
+      <h2>Data lokal</h2>
+      <p>Riwayat, favorit, dan kartu kontak pribadi disimpan di perangkat Anda. Anda dapat menghapus catatan di aplikasi dan mengekspor gambar kode ke Foto untuk digunakan kemudian. Menghapus aplikasi juga menghapus data lokalnya. Aplikasi tujuan ekspor atau penerima konten yang dibagikan mengelola salinan yang mereka terima.</p>
+      <h2>Kontak dan hak konsumen</h2>
+      <p>Untuk bantuan atau masukan, kirim email ke <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>. Hak konsumen yang ditetapkan dalam peraturan setempat tetap berlaku.</p>
+    </article>
+
     <footer>
       <span>Dotcask QR · 墨码匣</span>
       <a href="mailto:lixy19068@gmail.com">lixy19068@gmail.com</a>
@@ -199,14 +270,17 @@
   </div>
 
   <script>
-    var supported = ["en", "zh-Hans", "ja", "de", "es", "fr", "pt-BR"];
+    var supported = ["en", "zh-Hans", "ja", "de", "es", "fr", "pt-BR", "zh-Hant", "ko", "it", "th", "id"];
     function setLang(lang) {
       if (supported.indexOf(lang) === -1) lang = "en";
       document.documentElement.setAttribute("data-active-lang", lang);
       document.documentElement.lang = lang;
       supported.forEach(function(c) {
         var el = document.getElementById("btn-" + c);
-        if (el) el.classList.toggle("active", c === lang);
+        if (el) {
+          el.classList.toggle("active", c === lang);
+          el.setAttribute("aria-pressed", String(c === lang));
+        }
       });
       try { localStorage.setItem("dotcask_lang", lang); } catch (e) {}
     }
@@ -215,13 +289,18 @@
       try { saved = localStorage.getItem("dotcask_lang"); } catch (e) {}
       if (saved && supported.indexOf(saved) !== -1) { setLang(saved); return; }
       var nav = (navigator.language || "en").toLowerCase();
-      if (nav.startsWith("zh")) setLang("zh-Hans");
-      else if (nav.startsWith("ja")) setLang("ja");
-      else if (nav.startsWith("de")) setLang("de");
-      else if (nav.startsWith("es")) setLang("es");
-      else if (nav.startsWith("fr")) setLang("fr");
-      else if (nav.startsWith("pt")) setLang("pt-BR");
-      else setLang("en");
+      var parts = nav.split("-");
+      var language = parts[0];
+      if (language === "zh") {
+        // Explicit scripts take precedence over Traditional Chinese region defaults.
+        var traditional = parts.includes("hant") ||
+          (!parts.includes("hans") && parts.some(part => ["tw", "hk", "mo"].includes(part)));
+        setLang(traditional ? "zh-Hant" : "zh-Hans");
+      } else if (language === "pt") {
+        setLang("pt-BR");
+      } else {
+        setLang(language === "in" ? "id" : language);
+      }
     })();
   </script>
 </body>
