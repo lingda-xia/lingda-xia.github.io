@@ -209,7 +209,7 @@
     </div>
 
     <footer>
-      <span>Dotcask QR · 墨码匣</span>
+      <span>Dotcask QR · 墨码匣 · wenpeng Luo</span>
       <span>
         <a href="./privacy.html" data-lang="en">Privacy Policy</a>
         <a href="./privacy.html" data-lang="zh">隐私政策</a>
@@ -229,6 +229,9 @@
       try { localStorage.setItem('site_lang', lang); } catch (e) {}
     }
     (function init() {
+      var query = null;
+      try { query = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
+      if (query) { setLang(query.toLowerCase().startsWith('zh') ? 'zh' : 'en'); return; }
       var saved = null;
       try { saved = localStorage.getItem('site_lang'); } catch (e) {}
       var browserZh = (navigator.language || '').toLowerCase().startsWith('zh');
